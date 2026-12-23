@@ -51,6 +51,11 @@ export const profile = {
 			title: "My blog",
 			href: { subdomain: "blog", path: "/" },
 		},
+		mastodon: {
+			label: "Mastodon",
+			title: "My Mastodon",
+			href: { subdomain: "m", path: "/" },
+		},
 	} satisfies Record<string, ProfileLink>,
 } as const;
 

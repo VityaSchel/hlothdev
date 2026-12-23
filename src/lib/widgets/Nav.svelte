@@ -10,6 +10,7 @@
 	import telegramIcon from "#lib/assets/dock-icons/telegram.webp?enhanced&w=50;100;150;200&quality=90";
 	import mailIcon from "#lib/assets/dock-icons/mail.webp?enhanced&w=50;100;150;200&quality=90";
 	import blogIcon from "#lib/assets/dock-icons/blog.webp?enhanced&w=50;100;150;200&quality=90";
+	import mastodonIcon from "#lib/assets/dock-icons/mastodon.webp?enhanced&w=50;100;150;200&quality=90";
 
 	let selectedNavItem: SelectedNavItem | null = $state(null);
 
@@ -71,6 +72,13 @@
 				{...dock("blog")}
 				icon={blogIcon}
 				alt="My blog icon"
+				bind:selectedNavItem
+			/>
+			<NavItem
+				{...dock("mastodon")}
+				icon={mastodonIcon}
+				alt="Mastodon icon"
+				class="hidden px350:block"
 				bind:selectedNavItem
 			/>
 		</div>
