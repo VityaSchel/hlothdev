@@ -9,11 +9,11 @@ export type ProfileLink = {
 
 export const profile = {
 	name: "Viktor Shchelochkov",
-	role: "Senior Full Stack Web Developer",
+	role: "Senior Data Engineer",
 	location: "Madrid, Spain",
 	birthday: { year: 2005, month: 7, day: 6, utcOffsetHours: 4 },
 	summary:
-		"Hi, I’m Viktor Shchelochkov — Full Stack Web Developer and open-source enthusiast. I build applications and websites in Svelte, React, Next.js, and Swift.",
+		"Hi, I’m Viktor Shchelochkov — Data Engineer and open-source enthusiast. I build applications and websites in Svelte, React, Next.js, and Swift.",
 	about: {
 		title: "„Think different“",
 		subtitle: "is my life slogan",
