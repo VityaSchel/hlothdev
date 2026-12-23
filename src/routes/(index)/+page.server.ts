@@ -17,7 +17,7 @@ const isRedirectablePathname = (value: unknown): value is string =>
 		/^\/showcase\/[a-zA-Z0-9_-]+$/.test(value));
 
 export const actions: Actions = {
-	dismiss: async ({ request, cookies }) => {
+	dismiss: async ({ request, cookies, url }) => {
 		const formData = await request.formData().catch(() => new FormData());
 		const id = formData.get("alert");
 		const pathname = formData.get("redirect");
@@ -26,6 +26,7 @@ export const actions: Actions = {
 			path: "/",
 			httpOnly: false,
 			maxAge: 60 * 60 * 24 * 365,
+			...(url.hostname.endsWith(".onion") && { secure: false }),
 		});
 		redirect(303, isRedirectablePathname(pathname) ? pathname : "/");
 	},
