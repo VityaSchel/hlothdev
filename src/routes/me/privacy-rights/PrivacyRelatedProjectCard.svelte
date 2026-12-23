@@ -10,12 +10,14 @@
 		caption: string;
 		link: string;
 	} = $props();
+
+	const external = $derived(!link.startsWith("/"));
 </script>
 
 <a
 	href={link}
-	rel="noopener noreferrer"
-	target="_blank"
+	rel={external ? "noopener noreferrer" : undefined}
+	target={external ? "_blank" : undefined}
 	class="flex w-full items-center gap-3 rounded-xl border border-[#bbbbbf]
 		bg-white px-3 py-2 focus-sm-dark px1205:py-2.75 px1205:pr-6 px1205:pl-5.25"
 >

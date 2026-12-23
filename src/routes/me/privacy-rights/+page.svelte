@@ -125,7 +125,7 @@
 					/>
 					<PrivacyRelatedProjectCard
 						icon={sessionJsIcon}
-						link="https://sessionjs.github.io/docs/"
+						link="/showcase/session-js"
 						name="Session.js"
 						caption="The first bot framework for Session built with Bun"
 					/>
