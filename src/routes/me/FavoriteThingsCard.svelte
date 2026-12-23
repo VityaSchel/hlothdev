@@ -200,19 +200,12 @@
 	}
 	@supports (animation-timeline: view(x)) {
 		:global {
-			.animate-scroll {
+			.animate-scroll img {
 				animation-timeline: view(x);
-				view-timeline-name: --timeline_name;
-				view-timeline-axis: x;
-
-				img {
-					animation-timeline: --timeline_name;
-					view-timeline-axis: x;
-					animation-name: appear;
-					animation-direction: alternate;
-					animation-fill-mode: both;
-					animation-duration: 1ms;
-				}
+				animation-name: appear;
+				animation-direction: alternate;
+				animation-fill-mode: both;
+				animation-duration: 1ms;
 			}
 		}
 		@keyframes appear {
