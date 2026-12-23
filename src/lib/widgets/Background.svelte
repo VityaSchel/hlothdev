@@ -25,6 +25,7 @@
 	});
 
 	const saveData = $derived(page.data.saveData || connectionSaveData);
+	const motionAllowed = "(prefers-reduced-motion: no-preference)";
 </script>
 
 <div
@@ -53,9 +54,21 @@
 				w-full object-cover object-center motion-reduce:hidden"
 			loop
 		>
-			<source src={hevcVideo} type="video/mp4; codecs=hvc1" />
-			<source src={hevcVideo} type="video/mp4; codecs=hev1.1.6.L93.B0" />
-			<source src={av1Video} type="video/webm; codecs=av01.0.05M.08" />
+			<source
+				src={hevcVideo}
+				type="video/mp4; codecs=hvc1"
+				media={motionAllowed}
+			/>
+			<source
+				src={hevcVideo}
+				type="video/mp4; codecs=hev1.1.6.L93.B0"
+				media={motionAllowed}
+			/>
+			<source
+				src={av1Video}
+				type="video/webm; codecs=av01.0.05M.08"
+				media={motionAllowed}
+			/>
 		</video>
 	{/if}
 </div>
