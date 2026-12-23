@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { onMount } from "svelte";
+
 	const hours = 12;
 	const minutesBlock = 5;
 	const minuteRotation = 360 / (hours * minutesBlock);
@@ -13,7 +15,9 @@
 		timezone: string;
 	} = $props();
 
-	const now = new Date();
+	let now = $state.raw(new Date());
+	const syncTime = () => (now = new Date());
+	onMount(syncTime);
 	const time = $derived.by(() => {
 		const seconds = now.getUTCSeconds() + now.getUTCMilliseconds() / 1000;
 		const minutes = now.getUTCMinutes() + seconds / 60;
@@ -24,6 +28,8 @@
 		};
 	});
 </script>
+
+<svelte:document onvisibilitychange={syncTime} />
 
 <div
 	class="@container size-full cursor-default rounded-full bg-white p-[2.1%]
@@ -40,27 +46,29 @@
 				</span>
 			</div>
 		{/each}
-		<div
-			class="center-aligned-element arrow rotate-43200sec h-[27.73%] w-[4.2%]"
-			style="--initial-rotation: {hourRotation * (time.hours % 12)}deg;"
-		>
-			<span class="bottom-[24%] h-[78%] w-full"></span>
-			<span class="bottom-0 h-[36.36%] w-[40%]"></span>
-		</div>
-		<div
-			class="center-aligned-element arrow rotate-3600sec h-[46.21%] w-[4.2%]"
-			style="--initial-rotation: {minuteRotation * time.minutes}deg;"
-		>
-			<span class="bottom-[14.54%] h-[90%] w-full"></span>
-			<span class="bottom-0 h-[21.81%] w-[40%]"></span>
-		</div>
-		<div
-			class="center-aligned-element arrow seconds rotate-60sec h-[49%] w-[1%]"
-			style="--initial-rotation: {secondRotation * time.seconds}deg;"
-		>
-			<span class="bottom-0 size-full"></span>
-			<span class="top-full h-[14%] w-full"></span>
-		</div>
+		{#key now}
+			<div
+				class="center-aligned-element arrow rotate-43200sec h-[27.73%] w-[4.2%]"
+				style="--initial-rotation: {hourRotation * (time.hours % 12)}deg;"
+			>
+				<span class="bottom-[24%] h-[78%] w-full"></span>
+				<span class="bottom-0 h-[36.36%] w-[40%]"></span>
+			</div>
+			<div
+				class="center-aligned-element arrow rotate-3600sec h-[46.21%] w-[4.2%]"
+				style="--initial-rotation: {minuteRotation * time.minutes}deg;"
+			>
+				<span class="bottom-[14.54%] h-[90%] w-full"></span>
+				<span class="bottom-0 h-[21.81%] w-[40%]"></span>
+			</div>
+			<div
+				class="center-aligned-element arrow seconds rotate-60sec h-[49%] w-[1%]"
+				style="--initial-rotation: {secondRotation * time.seconds}deg;"
+			>
+				<span class="bottom-0 size-full"></span>
+				<span class="top-full h-[14%] w-full"></span>
+			</div>
+		{/key}
 		{#each { length: hours * minutesBlock }, i}
 			<div
 				class="border-aligned-element tick"
