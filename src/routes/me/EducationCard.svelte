@@ -1,7 +1,7 @@
 <script lang="ts">
 	import GridCard from "#lib/widgets/grid-cards/GridCard.svelte";
 	import Button from "#lib/ui/Button.svelte";
-	import bg from "#lib/assets/education.webp";
+	import bg from "#lib/assets/education.webp?format=webp&quality=80";
 	import bgLqip from "#lib/assets/education.webp?lqip";
 </script>
 

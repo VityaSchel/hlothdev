@@ -39,3 +39,8 @@ declare module "*?enhanced&w=50;100;150;200&quality=90" {
 	const picture: Picture;
 	export default picture;
 }
+
+declare module "*?format=webp&quality=80" {
+	const url: string;
+	export default url;
+}

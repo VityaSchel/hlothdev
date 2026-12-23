@@ -1,6 +1,6 @@
 <script lang="ts">
 	import GridCard from "#lib/widgets/grid-cards/GridCard.svelte";
-	import bg from "#lib/assets/hloth-charity.webp";
+	import bg from "#lib/assets/hloth-charity.webp?format=webp&quality=80";
 	import bgLqip from "#lib/assets/hloth-charity.webp?lqip";
 </script>
 
