@@ -22,7 +22,8 @@
 		"format": "prettier --write .",
 		"lint": "prettier --check . && eslint .",
 		"prepare": "husky",
-		"preview": "bun vite preview"
+		"preview": "bun vite preview",
+		"test": "bun test"
 	},
 	"lint-staged": {
 		"*.{js,ts,svelte}": [
