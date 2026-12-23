@@ -1,22 +1,20 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import website from "#showcase/at-dead-of-night-mods/website.webp?screenshot";
+	import cheats from "#showcase/at-dead-of-night-mods/cheats.webp?screenshot";
 
-	const { image } = showcaseImages("at-dead-of-night-mods");
-
-	export const atDeadOfNightModsProject: ShowcaseItem = {
-		id: "at-dead-of-night-mods",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Website with free mods and unofficial Android, iPhone and macOS ports of At Dead Of Night",
 		images: [
 			{
-				...image("website"),
+				...website,
 				alt: "At Dead Of Night mods website with cards for the Android, iPhone and macOS ports, cheats, Russian dubbing and At Dead Of Jerma",
 			},
 			{
-				...image("cheats"),
+				...cheats,
 				alt: "At Dead Of Night cheats with a live map of Jimmy and Maya and lists of item rooms and key locations",
 			},
 		],

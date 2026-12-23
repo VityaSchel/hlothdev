@@ -1,18 +1,15 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import repository from "#showcase/forkejo/repository.webp?screenshot";
 
-	const { image } = showcaseImages("forkejo");
-
-	export const forkejoProject: ShowcaseItem = {
-		id: "forkejo",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Security-focused fork of Forgejo, a self-hosted git server, with reproducible releases",
 		images: [
 			{
-				...image("repository"),
+				...repository,
 				alt: "Forkejo repository page on forkejo.org, a git server running Forkejo",
 			},
 		],

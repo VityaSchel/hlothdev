@@ -1,21 +1,19 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
+	import customChallenge from "#showcase/anubis-unbranded/custom-challenge.webp?screenshot";
+	import repository from "#showcase/anubis-unbranded/repository.webp?screenshot";
 
-	const { image } = showcaseImages("anubis-unbranded");
-
-	export const anubisUnbrandedProject: ShowcaseItem = {
-		id: "anubis-unbranded",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Anubis firewall releases with free HTML and CSS customization",
 		images: [
 			{
-				...image("custom-challenge"),
+				...customChallenge,
 				alt: "Anubis challenge page customized for Open Grind, with a yellow Anubis holding a scythe and the text: Verifying your connection",
 			},
 			{
-				...image("repository"),
+				...repository,
 				alt: "Anubis Unbranded repository page on GitHub",
 			},
 		],

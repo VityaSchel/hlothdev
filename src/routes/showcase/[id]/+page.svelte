@@ -1,22 +1,21 @@
 <script lang="ts">
 	import { showcaseNames } from "#lib/showcase/index.ts";
-	import { showcase } from "#lib/showcase/items.ts";
 	import PageWrapper from "#lib/widgets/PageWrapper.svelte";
 	import SubpageWrapper from "#lib/widgets/SubpageWrapper.svelte";
 	import type { PageProps } from "./$types";
 	import PageMetadata from "#lib/widgets/PageMetadata.svelte";
 
 	let { data }: PageProps = $props();
-	const project = $derived(showcase[data.id]);
-	const name = $derived(showcaseNames[data.id]);
+	const { id, project } = $derived(data);
+	const name = $derived(showcaseNames[id]);
 </script>
 
 <PageMetadata {name} description={project.shortDescription} />
-{#key project.id}
-	<PageWrapper viewId="showcase-{project.id}" class="showcase-view-transition">
+{#key id}
+	<PageWrapper viewId="showcase-{id}" class="showcase-view-transition">
 		<SubpageWrapper
 			class="overflow-auto rounded-b-4xl focus-scrollable"
-			title="{project.id}.svelte"
+			title="{id}.svelte"
 			srTitle="Showcase project page: {name}"
 			backUrl="/"
 		>

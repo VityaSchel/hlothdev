@@ -1,18 +1,15 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import image from "#showcase/moreofme/image.webp?screenshot";
 
-	const { image } = showcaseImages("moreofme");
-
-	export const moreOfMeWebsite: ShowcaseItem = {
-		id: "moreofme",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"A personal web space, encouraging users to express their thoughts and hobbies, made for freelance client in 2024-2025",
 		images: [
 			{
-				...image("image"),
+				...image,
 				alt: "Moreof.me pages screenshots collage: profile page with text: Viktor Shchelochkov / Twix fan / @hlothdev / Bio / Postboard / Weeklies. My interests: Sushi, Gym, Horror, Documentaries, Pop, Programming, Sense of adventure, Being family-oriented, LGBTQ+ rights, Voter rights. Currently: Listening Overworld Day Re-Logic / Watching Severance / Playing At Dead of Night / Reading Navalny / Podcast 81: With Jerma985; Post editor; Gradient color, color picker; Analytics page; New post page; Share your Moreofme; Share post",
 			},
 		],

@@ -1,26 +1,25 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import videos from "#showcase/native-aerials/videos.webp?screenshot";
+	import merged from "#showcase/native-aerials/merged.webp?screenshot";
+	import lockScreen from "#showcase/native-aerials/lock-screen.webp?screenshot";
 
-	const { image } = showcaseImages("native-aerials");
-
-	export const nativeAerialsApp: ShowcaseItem = {
-		id: "native-aerials",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"macOS app that merges video wallpapers into one that changes with the time of day",
 		images: [
 			{
-				...image("videos"),
+				...videos,
 				alt: "Native Aerials window with eight separate Golden Gate and Tahoe video wallpapers and a toggle turned off",
 			},
 			{
-				...image("merged"),
+				...merged,
 				alt: "Native Aerials window with the toggle turned on, merging the videos into two wallpapers: Golden Gate and Tahoe",
 			},
 			{
-				...image("lock-screen"),
+				...lockScreen,
 				alt: "macOS lock screen at 08:30 with the morning Tahoe wallpaper",
 			},
 		],

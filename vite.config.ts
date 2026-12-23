@@ -4,12 +4,13 @@ import { sveltekit } from "@sveltejs/kit/vite";
 import tailwindcss from "@tailwindcss/vite";
 import { execSync } from "node:child_process";
 import { defineConfig } from "vite";
-import { lqip, renderSvg } from "./image-vite-plugins.ts";
+import { lqip, renderSvg, screenshot } from "./image-vite-plugins.ts";
 
 export default defineConfig({
 	plugins: [
 		tailwindcss(),
 		lqip(),
+		screenshot(),
 		enhancedImages(),
 		renderSvg(),
 		sveltekit({

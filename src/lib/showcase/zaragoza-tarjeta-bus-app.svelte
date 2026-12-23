@@ -1,18 +1,15 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import screenshots from "#showcase/zaragoza-tarjeta-bus/screenshots.webp?screenshot";
 
-	const { image } = showcaseImages("zaragoza-tarjeta-bus");
-
-	export const zaragozaTarjetaBusApp: ShowcaseItem = {
-		id: "zaragoza-tarjeta-bus",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Android app that shows the balance, trips and top-ups of Zaragoza transport cards",
 		images: [
 			{
-				...image("screenshots"),
+				...screenshots,
 				transparent: true,
 				alt: "Two Zaragoza Tarjeta Bus screens: one asks to hold an Avanza or Lazo card against the back of the phone, the other shows a balance of 1.23 euros with recent rides and top-ups",
 			},

@@ -1,26 +1,25 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import conversationDark from "#showcase/telement/conversation-dark.webp?screenshot";
+	import conversationLight from "#showcase/telement/conversation-light.webp?screenshot";
+	import player from "#showcase/telement/player.webp?screenshot";
 
-	const { image } = showcaseImages("telement");
-
-	export const telementApp: ShowcaseItem = {
-		id: "telement",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Telegram-style Element fork for Matrix with round video messages, stickers and GIFs",
 		images: [
 			{
-				...image("conversation-dark"),
+				...conversationDark,
 				alt: "Telement group chat in the dark theme on a wallpaper, with the GIF picker open",
 			},
 			{
-				...image("conversation-light"),
+				...conversationLight,
 				alt: "The same Telement group chat in the light theme, next to the chat list",
 			},
 			{
-				...image("player"),
+				...player,
 				alt: "Telement player with its speed menu at 1.5x over a round video message, a voice message and a sticker",
 			},
 		],

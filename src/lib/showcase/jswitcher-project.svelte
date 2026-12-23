@@ -1,22 +1,20 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import screenshot1 from "#showcase/jswitcher/screenshot-1.webp?screenshot";
+	import screenshot2 from "#showcase/jswitcher/screenshot-2.webp?screenshot";
 
-	const { image } = showcaseImages("jswitcher");
-
-	export const jswitcherProject: ShowcaseItem = {
-		id: "jswitcher",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"A Figma plugin for seamless component and font conversion",
 		images: [
 			{
-				...image("screenshot-1"),
+				...screenshot1,
 				alt: "JSwitcher auth form screenshot requesting OAuth code from user",
 			},
 			{
-				...image("screenshot-2"),
+				...screenshot2,
 				alt: "JSwitcher fonts mapping settings",
 			},
 		],

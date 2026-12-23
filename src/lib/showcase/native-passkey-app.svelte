@@ -1,22 +1,20 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import dialogDark from "#showcase/native-passkey/dialog-dark.webp?screenshot";
+	import dialogLight from "#showcase/native-passkey/dialog-light.webp?screenshot";
 
-	const { image } = showcaseImages("native-passkey");
-
-	export const nativePasskeyApp: ShowcaseItem = {
-		id: "native-passkey",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Virtual security key for macOS that stores passkeys in the Secure Enclave, protected by Touch ID",
 		images: [
 			{
-				...image("dialog-dark"),
+				...dialogDark,
 				alt: "Native Passkey dialog in the dark theme asking to create a passkey for webauthn.io, next to a browser waiting for a security key",
 			},
 			{
-				...image("dialog-light"),
+				...dialogLight,
 				alt: "The same Native Passkey dialog in the light theme",
 			},
 		],

@@ -47,6 +47,31 @@ export function renderSvg(): Plugin {
 	};
 }
 
+export function screenshot(): Plugin {
+	return {
+		name: "screenshot",
+		enforce: "pre",
+		load: {
+			filter: {
+				id: /\?screenshot$/,
+			},
+			handler(id) {
+				const source = sourcePath(id);
+				const picture = `${source}?enhanced&w=640;960;1280;1920;2560&quality=80`;
+				return {
+					code: [
+						`import src from ${JSON.stringify(picture)};`,
+						`import lqip from ${JSON.stringify(`${source}?lqip`)};`,
+						"export default { src, lqip };",
+					].join("\n"),
+					map: null,
+					moduleType: "js",
+				};
+			},
+		},
+	};
+}
+
 export function lqip(): Plugin {
 	return {
 		name: "lqip",

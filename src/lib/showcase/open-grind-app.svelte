@@ -1,17 +1,14 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
+	import screenshots from "#showcase/open-grind/screenshots.webp?screenshot";
 
-	const { image } = showcaseImages("open-grind");
-
-	export const openGrindApp: ShowcaseItem = {
-		id: "open-grind",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Free and open source Grindr client for phones and computers with no ads, trackers or paywalls",
 		images: [
 			{
-				...image("screenshots"),
+				...screenshots,
 				transparent: true,
 				alt: "Six Open Grind screens: the profile grid, a chat, the Right Now feed, filters, a profile and a map for choosing a location",
 			},

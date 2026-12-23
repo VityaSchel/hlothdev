@@ -1,18 +1,15 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import repository from "#showcase/forgejo-actions-orchestrator/repository.webp?screenshot";
 
-	const { image } = showcaseImages("forgejo-actions-orchestrator");
-
-	export const forgejoActionsOrchestratorProject: ShowcaseItem = {
-		id: "forgejo-actions-orchestrator",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Rust daemon that rents a single-use cloud machine for each Forgejo Actions job",
 		images: [
 			{
-				...image("repository"),
+				...repository,
 				alt: "Repository page of Forgejo Actions Orchestrator on git.hloth.dev",
 			},
 		],

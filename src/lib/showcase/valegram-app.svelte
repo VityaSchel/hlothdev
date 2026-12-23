@@ -1,17 +1,14 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
+	import website from "#showcase/valegram/website.webp?screenshot";
 
-	const { image } = showcaseImages("valegram");
-
-	export const valegramApp: ShowcaseItem = {
-		id: "valegram",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Telegram fork without ads, premium upsells, gifts and other annoyances",
 		images: [
 			{
-				...image("website"),
+				...website,
 				alt: "Valegram website with the text: Valegram, bullshit-free Telegram fork. Download for Android. iPhone, PC, Linux and macOS versions are marked as coming soon",
 			},
 		],

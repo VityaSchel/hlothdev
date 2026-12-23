@@ -1,29 +1,29 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import screenshot1 from "#showcase/sipacker/screenshot-1.webp?screenshot";
+	import siquester from "#showcase/sipacker/siquester.webp?screenshot";
+	import screenshot2 from "#showcase/sipacker/screenshot-2.webp?screenshot";
+	import screenshot3 from "#showcase/sipacker/screenshot-3.webp?screenshot";
 
-	const { image } = showcaseImages("sipacker");
-
-	export const sipackerProject: ShowcaseItem = {
-		id: "sipacker",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription: "A PWA for creating playable SiGame custom packs",
 		images: [
 			{
-				...image("screenshot-1"),
+				...screenshot1,
 				alt: "SIPacker website screenshot with a list of questions in a pack",
 			},
 			{
-				...image("siquester"),
+				...siquester,
 				alt: "The official SiQuester app running on Windows",
 			},
 			{
-				...image("screenshot-2"),
+				...screenshot2,
 				alt: "SIPacker website screenshot with a question editor",
 			},
 			{
-				...image("screenshot-3"),
+				...screenshot3,
 				alt: "SIPacker website screenshot with file manager with compression options",
 			},
 		],

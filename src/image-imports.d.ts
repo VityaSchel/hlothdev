@@ -19,6 +19,13 @@ declare module "*?lqip" {
 	export default placeholder;
 }
 
+declare module "*?screenshot" {
+	import type { Picture } from "@sveltejs/enhanced-img";
+
+	const image: { src: Picture; lqip: { lqip: string } };
+	export default image;
+}
+
 declare module "*?enhanced&quality=80" {
 	import type { Picture } from "@sveltejs/enhanced-img";
 

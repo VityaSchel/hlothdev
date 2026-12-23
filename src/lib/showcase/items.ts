@@ -1,25 +1,3 @@
-import { openGrindApp } from "./open-grind-app.svelte";
-import { telementApp } from "./telement-app.svelte";
-import { valegramApp } from "./valegram-app.svelte";
-import { nativeNoteApp } from "./native-note-app.svelte";
-import { nativeAerialsApp } from "./native-aerials-app.svelte";
-import { nativePasskeyApp } from "./native-passkey-app.svelte";
-import { zaragozaTarjetaBusApp } from "./zaragoza-tarjeta-bus-app.svelte";
-
-import { forkejoProject } from "./forkejo-project.svelte";
-import { atDeadOfNightModsProject } from "./at-dead-of-night-mods-project.svelte";
-import { buckshotRouletteProject } from "./buckshot-roulette-project.svelte";
-import { lufinProject } from "./lufin-project.svelte";
-import { sessionJsProject } from "./session-js-project.svelte";
-import { forgejoActionsOrchestratorProject } from "./forgejo-actions-orchestrator-project.svelte";
-import { anubisUnbrandedProject } from "./anubis-unbranded-project.svelte";
-import { sipackerProject } from "./sipacker-project.svelte";
-
-import { nockTradeWebsite } from "./nock-trade-website.svelte";
-import { moreOfMeWebsite } from "./moreofme-website.svelte";
-import { undditWebsite } from "./unddit-website.svelte";
-import { jswitcherProject } from "./jswitcher-project.svelte";
-
 import type { ProjectId } from "#lib/showcase/index.ts";
 import type { Picture } from "@sveltejs/enhanced-img";
 import type { Snippet } from "svelte";
@@ -30,7 +8,6 @@ export type ShowcaseImage = {
 };
 
 export type ShowcaseItem = {
-	id: ProjectId;
 	description: Snippet;
 	/** Description for meta-tags under 160 characters */
 	shortDescription: string;
@@ -42,26 +19,31 @@ export type ShowcaseItem = {
 	links?: () => { url: string; label: string }[];
 };
 
-export const showcase = {
-	"open-grind": openGrindApp,
-	telement: telementApp,
-	valegram: valegramApp,
-	"native-note": nativeNoteApp,
-	"native-aerials": nativeAerialsApp,
-	"native-passkey": nativePasskeyApp,
-	"zaragoza-tarjeta-bus": zaragozaTarjetaBusApp,
+const modules = {
+	"open-grind": () => import("./open-grind-app.svelte"),
+	telement: () => import("./telement-app.svelte"),
+	valegram: () => import("./valegram-app.svelte"),
+	"native-note": () => import("./native-note-app.svelte"),
+	"native-aerials": () => import("./native-aerials-app.svelte"),
+	"native-passkey": () => import("./native-passkey-app.svelte"),
+	"zaragoza-tarjeta-bus": () => import("./zaragoza-tarjeta-bus-app.svelte"),
 
-	forkejo: forkejoProject,
-	"at-dead-of-night-mods": atDeadOfNightModsProject,
-	"buckshot-roulette": buckshotRouletteProject,
-	lufin: lufinProject,
-	"session-js": sessionJsProject,
-	"forgejo-actions-orchestrator": forgejoActionsOrchestratorProject,
-	"anubis-unbranded": anubisUnbrandedProject,
-	sipacker: sipackerProject,
+	forkejo: () => import("./forkejo-project.svelte"),
+	"at-dead-of-night-mods": () =>
+		import("./at-dead-of-night-mods-project.svelte"),
+	"buckshot-roulette": () => import("./buckshot-roulette-project.svelte"),
+	lufin: () => import("./lufin-project.svelte"),
+	"session-js": () => import("./session-js-project.svelte"),
+	"forgejo-actions-orchestrator": () =>
+		import("./forgejo-actions-orchestrator-project.svelte"),
+	"anubis-unbranded": () => import("./anubis-unbranded-project.svelte"),
+	sipacker: () => import("./sipacker-project.svelte"),
 
-	"nock-trade": nockTradeWebsite,
-	moreofme: moreOfMeWebsite,
-	unddit: undditWebsite,
-	jswitcher: jswitcherProject,
-} satisfies Record<ProjectId, ShowcaseItem>;
+	"nock-trade": () => import("./nock-trade-website.svelte"),
+	moreofme: () => import("./moreofme-website.svelte"),
+	unddit: () => import("./unddit-website.svelte"),
+	jswitcher: () => import("./jswitcher-project.svelte"),
+} satisfies Record<ProjectId, () => Promise<{ project: ShowcaseItem }>>;
+
+export const loadProject = async (id: ProjectId) =>
+	(await modules[id]()).project;

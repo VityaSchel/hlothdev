@@ -1,10 +1,10 @@
 import { json, type RequestHandler } from "@sveltejs/kit";
 import { profile, resolveHref, type ProfileLink } from "#lib/profile.ts";
-import { showcase } from "#lib/showcase/items.ts";
+import { loadProject } from "#lib/showcase/items.ts";
 import { appNames, projectNames, type ProjectId } from "#lib/showcase/index.ts";
 import { originFor } from "#lib/utils.ts";
 
-export const GET: RequestHandler = ({ url }) => {
+export const GET: RequestHandler = async ({ url }) => {
 	const onion = url.host.endsWith(".onion");
 	const site = originFor(onion);
 	const subdomainUrl = (subdomain: string, path: string) =>
@@ -13,13 +13,15 @@ export const GET: RequestHandler = ({ url }) => {
 		kind: "app" | "project",
 		names: Partial<Record<ProjectId, string>>,
 	) =>
-		Object.entries(names).map(([id, name]) => ({
-			id,
-			kind,
-			name,
-			summary: showcase[id as ProjectId].shortDescription,
-			url: `${site}/showcase/${id}`,
-		}));
+		Promise.all(
+			Object.entries(names).map(async ([id, name]) => ({
+				id,
+				kind,
+				name,
+				summary: (await loadProject(id as ProjectId)).shortDescription,
+				url: `${site}/showcase/${id}`,
+			})),
+		);
 
 	return json({
 		name: profile.name,
@@ -38,8 +40,8 @@ export const GET: RequestHandler = ({ url }) => {
 			}),
 		),
 		showcase: [
-			...toShowcase("app", appNames),
-			...toShowcase("project", projectNames),
+			...(await toShowcase("app", appNames)),
+			...(await toShowcase("project", projectNames)),
 		],
 		donate: {
 			url: `${site}/donate`,

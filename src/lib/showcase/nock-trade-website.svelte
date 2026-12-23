@@ -1,38 +1,40 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import screenshot1 from "#showcase/nock-trade/screenshot-1.webp?screenshot";
+	import screenshot2 from "#showcase/nock-trade/screenshot-2.webp?screenshot";
+	import screenshot3 from "#showcase/nock-trade/screenshot-3.webp?screenshot";
+	import screenshot4 from "#showcase/nock-trade/screenshot-4.webp?screenshot";
+	import screenshot5 from "#showcase/nock-trade/screenshot-5.webp?screenshot";
+	import screenshot6 from "#showcase/nock-trade/screenshot-6.webp?screenshot";
 
-	const { image } = showcaseImages("nock-trade");
-
-	export const nockTradeWebsite: ShowcaseItem = {
-		id: "nock-trade",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"A trading platform that allows users to trade various assets seamlessly, made for freelance client in 2025",
 		images: [
 			{
-				...image("screenshot-1"),
+				...screenshot1,
 				alt: "Nock.trade home page screenshot with cards: Total funds deposited / Buy orders in this September / Sell orders in this September / Active users; Buy nock for BTC (2 WTS orders) / Sell nock for BTC (0 WTB orders)",
 			},
 			{
-				...image("screenshot-2"),
+				...screenshot2,
 				alt: "Nock.trade login page screenshot with text: Welcome back / Login to your Nock Trade account; Email / Password / Login",
 			},
 			{
-				...image("screenshot-3"),
+				...screenshot3,
 				alt: "Nock.trade order creation page screenshot with text: New order; Buy / Sell; Buy [input field] NOCK for [input field] USD each; Total … $0.00 USD / BTC; Your nock address – to receive funds / [input field]; Your BTC address – in case you cancel the order / [input field]; The exchange is performed between NOCK and BTC, and the USD price is only for your reference. 1 BTC = 112,883.80 USD; Fee: 0.5% +transaction costs / [button] Create order",
 			},
 			{
-				...image("screenshot-4"),
+				...screenshot4,
 				alt: "Nock.trade order fulfill page with text: You receive up to 90000 NOCK / They receive up to 0.01440000 BTC; N 50 Your receiving Nock address / max: N 90000; Your BTC address / [input field] To receive Nock; Your BTC address / [input field] To receive refund in case of failure; [button] Confirm purchase / Fee: 0.5% + transaction costs",
 			},
 			{
-				...image("screenshot-5"),
+				...screenshot5,
 				alt: "Nock.trade home page in dark theme",
 			},
 			{
-				...image("screenshot-6"),
+				...screenshot6,
 				alt: "Nock.trade account page in dark theme with text: Viktor / [button with a pencil]; nocktrade@hloth.dev; Change password / Delete account",
 			},
 		],

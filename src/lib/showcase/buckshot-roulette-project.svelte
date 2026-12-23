@@ -1,22 +1,20 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import website from "#showcase/buckshot-roulette/website.webp?screenshot";
+	import game from "#showcase/buckshot-roulette/game.webp?screenshot";
 
-	const { image } = showcaseImages("buckshot-roulette");
-
-	export const buckshotRouletteProject: ShowcaseItem = {
-		id: "buckshot-roulette",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Unofficial native macOS port of Buckshot Roulette, free for owners of the game",
 		images: [
 			{
-				...image("website"),
+				...website,
 				alt: "Buckshot Roulette macOS port website with the port description, screenshots and a download button",
 			},
 			{
-				...image("game"),
+				...game,
 				transparent: true,
 				alt: "Buckshot Roulette running in a macOS window",
 			},

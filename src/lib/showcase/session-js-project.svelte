@@ -1,18 +1,15 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import docs from "#showcase/session-js/docs.webp?screenshot";
 
-	const { image } = showcaseImages("session-js");
-
-	export const sessionJsProject: ShowcaseItem = {
-		id: "session-js",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"JavaScript library for building bots, clients and automation for Session messenger",
 		images: [
 			{
-				...image("docs"),
+				...docs,
 				alt: "Session.js documentation website open on the page about sending messages, with code examples",
 			},
 		],

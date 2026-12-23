@@ -1,23 +1,21 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import devices from "#showcase/native-note/devices.webp?screenshot";
+	import macos from "#showcase/native-note/macos.webp?screenshot";
 
-	const { image } = showcaseImages("native-note");
-
-	export const nativeNoteApp: ShowcaseItem = {
-		id: "native-note",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"Native end-to-end encrypted note-taking app for macOS and Android with a self-hosted sync server",
 		images: [
 			{
-				...image("devices"),
+				...devices,
 				transparent: true,
 				alt: "Native Note in the dark theme on a laptop and a phone",
 			},
 			{
-				...image("macos"),
+				...macos,
 				transparent: true,
 				alt: "Native Note window on macOS with a list of notes and an open note titled Weekend in Lisbon",
 			},

@@ -1,26 +1,25 @@
 <script lang="ts" module>
 	import type { ShowcaseItem } from "#lib/showcase/items.ts";
-	import { showcaseImages } from "#lib/showcase/images.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
+	import screenshot1 from "#showcase/lufin/screenshot-1.webp?screenshot";
+	import screenshot2 from "#showcase/lufin/screenshot-2.webp?screenshot";
+	import lufinScreenshotter from "#showcase/lufin/lufin-screenshotter.webp?screenshot";
 
-	const { image } = showcaseImages("lufin");
-
-	export const lufinProject: ShowcaseItem = {
-		id: "lufin",
+	export const project: ShowcaseItem = {
 		description,
 		shortDescription:
 			"A modern self-hosted file-sharing service and an alternative to lufi",
 		images: [
 			{
-				...image("screenshot-1"),
+				...screenshot1,
 				alt: "Lufin frontend screenshot with text: Drag and drop files here or [Add the files] button / Finish upload / Set a password / [Checkbox] Delete on first download / [Checkbox] Make a zip archive before downloading / [Checkbox] Encrypt with end-to-end encryption (Disable encryption so that a direct link to the uploaded file works (e.g. for embedding images)) / Upload as folder — 2 files / Data retention periods and other conditions of use",
 			},
 			{
-				...image("screenshot-2"),
+				...screenshot2,
 				alt: "Lufin frontend screenshot with text: Uploads history / Only files sent through this browser will be shown here. This list is in localStorage: if you clear the data in localStorage, <...> deleted. Dark lines mean that the files have expired and are no longer available. Русский / Українська / Беларуская / English / Български / Čeština / Dansk / Nederlands / Eesti / Suomi / Français / Deutsch / Ελληνικά / Magyar / Italiano / Latviešu / Lietuvių / Norsk / Polski / Português / Română / Slovenčina",
 			},
 			{
-				...image("lufin-screenshotter"),
+				...lufinScreenshotter,
 				alt: "Lufin screenshotter image editor with text: wow new design thanks apple now I have to remake my website which is not even finished yet / look I can do blur too! with this editor tools",
 			},
 		],
