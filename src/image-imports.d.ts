@@ -4,11 +4,6 @@ type SvgRenderResult = {
 	url: string;
 };
 
-declare module "*.svg?render" {
-	const svg: SvgRenderResult;
-	export default svg;
-}
-
 declare module "*.svelte?render" {
 	const svg: SvgRenderResult;
 	export default svg;

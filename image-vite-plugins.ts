@@ -20,7 +20,7 @@ export function renderSvg(): Plugin {
 		name: "render-svg",
 		transform: {
 			filter: {
-				id: /\.(svelte|svg)\?render$/,
+				id: /\.svelte\?render$/,
 			},
 			order: "post",
 			async handler(_, id) {
