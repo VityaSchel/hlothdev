@@ -7,7 +7,6 @@
 		containerClass,
 		children,
 		cornerRadius = 32,
-		cornerSmoothing = 0.6,
 		innerStrokeWidth = 1,
 		arrow,
 	}: {
@@ -15,7 +14,6 @@
 		containerClass?: import("svelte/elements").ClassValue;
 		children: import("svelte").Snippet;
 		cornerRadius?: number;
-		cornerSmoothing?: number;
 		innerStrokeWidth?: number;
 		arrow?: boolean;
 	} = $props();
@@ -29,7 +27,7 @@
 					width,
 					height,
 					cornerRadius,
-					cornerSmoothing,
+					cornerSmoothing: 0.6,
 				})
 			: null,
 	);

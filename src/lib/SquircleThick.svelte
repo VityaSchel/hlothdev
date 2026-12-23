@@ -5,17 +5,14 @@
 	let {
 		class: className,
 		children,
-		cornerRadius = 30,
-		cornerSmoothing = 1,
 		translucent,
 	}: {
 		class?: import("svelte/elements").ClassValue;
 		children: import("svelte").Snippet;
-		cornerRadius?: number;
-		cornerSmoothing?: number;
 		translucent?: boolean;
 	} = $props();
 
+	const cornerRadius = 30;
 	const uid = $props.id();
 	let width = $state(0);
 	let height = $state(0);
@@ -25,7 +22,7 @@
 					width,
 					height,
 					cornerRadius,
-					cornerSmoothing,
+					cornerSmoothing: 1,
 				})
 			: null,
 	);
