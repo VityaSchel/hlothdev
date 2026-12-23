@@ -105,7 +105,7 @@
 					tracking-[-0.3cqw] wrap-break-word @px170:tracking-[-0.25cqw]
 					@px215:tracking-[-0.2cqw] @px239:tracking-[-0.19cqw]"
 			>
-				I advocate for privacy and prefer self-hosting over SAAS. All my
+				I advocate for privacy and prefer self-hosting over SAAS. Some of my
 				personal websites are available in Tor onion network under <a
 					href="http://{torDomain}/me"
 					rel="nofollow noreferrer noopener"
