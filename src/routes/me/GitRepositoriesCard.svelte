@@ -1,5 +1,6 @@
 <script lang="ts">
 	import ForgejoIcon from "#lib/icons/ForgejoIcon.svelte";
+	import { profile, resolveHref } from "#lib/profile.ts";
 	import { subdomainUrl } from "#lib/utils.ts";
 	import GridCard from "#lib/widgets/grid-cards/GridCard.svelte";
 
@@ -8,10 +9,12 @@
 	}: {
 		repositories: string;
 	} = $props();
+
+	const { href, label } = profile.links.forkejo;
 </script>
 
 <a
-	href={subdomainUrl("git", "/hloth")}
+	href={resolveHref(href, subdomainUrl)}
 	rel="noopener noreferrer"
 	target="_blank"
 	class="@container col-start-1 col-end-2 row-start-11 row-end-12 cursor-default
@@ -19,7 +22,7 @@
 		px580:row-start-5 px580:row-end-6 lg:col-start-6 lg:col-end-7 lg:row-start-5
 		lg:row-end-6 px1180:col-start-8 px1180:col-end-9 px1180:row-start-3
 		px1180:row-end-4"
-	aria-label="{repositories} repositories on my Forgejo git server"
+	aria-label="{repositories} repositories on my {label} git server"
 >
 	<GridCard
 		size="xs"

@@ -7,8 +7,13 @@ export type ProfileLink = {
 	highlight?: true;
 };
 
+const firstName = "Viktor";
+const lastName = "Shchelochkov";
+
 export const profile = {
-	name: "Viktor Shchelochkov",
+	firstName,
+	lastName,
+	name: `${firstName} ${lastName}`,
 	role: "Senior Data Engineer",
 	location: "Madrid, Spain",
 	birthday: { year: 2005, month: 7, day: 6, utcOffsetHours: 4 },

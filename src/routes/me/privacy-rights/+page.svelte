@@ -5,6 +5,7 @@
 	import PrivacyRelatedProjectCard from "./PrivacyRelatedProjectCard.svelte";
 	import PrivateContactMethod from "./PrivateContactMethod.svelte";
 	import PageMetadata from "#lib/widgets/PageMetadata.svelte";
+	import { profile } from "#lib/profile.ts";
 	import { siteUrl, subdomainUrl, torDomain } from "#lib/utils.ts";
 	import { morphName } from "#lib/view-transition.svelte.ts";
 	import sessionNativeIcon from "#showcase/session-native/logo-square-xs.webp?no-inline";
@@ -168,7 +169,7 @@
 			{@render heading("Ways to contact me securely")}
 			<div class="grid grid-cols-3 gap-2 lg:flex lg:justify-center">
 				<PrivateContactMethod
-					link="https://matrix.to/#/@hloth:hloth.dev"
+					link={profile.links.matrix.href}
 					name="Matrix"
 					preferred
 				>
@@ -186,7 +187,7 @@
 						</svg>
 					{/snippet}
 				</PrivateContactMethod>
-				<PrivateContactMethod link="mailto:hi@hloth.dev" name="Email">
+				<PrivateContactMethod link={profile.links.email.href} name="Email">
 					{#snippet icon()}
 						<svg
 							viewBox="0 0 22 16"
