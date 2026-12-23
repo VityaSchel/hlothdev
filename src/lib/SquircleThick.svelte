@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { browser } from "$app/env";
-	import { browserSupportsSVG, getSquirclePath } from "#lib/utils.ts";
+	import { browserSupportsSVG, getSquirclePath } from "#lib/squircle.ts";
 
 	let {
 		class: className,
@@ -17,14 +17,7 @@
 	let width = $state(0);
 	let height = $state(0);
 	const squircle = $derived(
-		width && height
-			? getSquirclePath({
-					width,
-					height,
-					cornerRadius,
-					cornerSmoothing: 1,
-				})
-			: null,
+		getSquirclePath({ width, height, cornerRadius, cornerSmoothing: 1 }),
 	);
 </script>
 

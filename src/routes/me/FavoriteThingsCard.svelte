@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { browser } from "$app/env";
-	import { getSquirclePath, transition } from "#lib/utils.ts";
+	import { getSquirclePath } from "#lib/squircle.ts";
+	import { transition } from "#lib/utils.ts";
 	import { onMount } from "svelte";
 	import favoriteThings from "#lib/assets/favorite-things/favorite-things.webp?enhanced&quality=80";
 	import favoriteThingsLqip from "#lib/assets/favorite-things/favorite-things.webp?lqip";
@@ -79,19 +80,15 @@
 
 	let width = $state(0);
 	let height = $state(0);
-	let clipPath = $derived.by(() => {
-		if (!width || !height) return "";
-		return getSquirclePath({
+	const squircle = $derived(
+		getSquirclePath({
 			cornerSmoothing: 0.6,
 			cornerRadius: 0.125984252 * width,
 			width,
 			height,
-		});
-	});
-
-	const clipPathStyle = $derived(
-		clipPath === null ? undefined : `clip-path: path('${clipPath}')`,
+		}),
 	);
+	const clipPath = $derived(squircle && `path('${squircle}')`);
 
 	let scroll = $state(0);
 	let scrollContainer: HTMLDivElement;
@@ -140,7 +137,7 @@
 			tabindex="0"
 			role="list"
 			aria-label="A horizontally scrollable list of my favorite things"
-			style={clipPathStyle}
+			style:clip-path={clipPath}
 		>
 			{#each images as { src, lqip, alt, href }, i (i)}
 				<div class="size-full shrink-0 snap-center" role="listitem">
@@ -150,7 +147,7 @@
 						target={href ? "_blank" : undefined}
 						class="animate-scroll block size-full cursor-default overflow-clip
 							rounded-[12.59cqw]"
-						style={clipPathStyle}
+						style:clip-path={clipPath}
 						{href}
 					>
 						<enhanced:img
@@ -158,7 +155,8 @@
 							{alt}
 							class="size-full shrink-0 rounded-[12.59cqw] bg-neutral-600
 								bg-cover object-cover indent-[8cqw] text-[6.22cqw] text-inherit"
-							style="background-image: url({lqip}); {clipPathStyle}"
+							style="background-image: url({lqip})"
+							style:clip-path={clipPath}
 							draggable="false"
 							width="508"
 							height="246"
