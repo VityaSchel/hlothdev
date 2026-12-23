@@ -52,7 +52,9 @@
 	<h2>The problem</h2>
 	<p>
 		The official desktop installable <a
-			href="https://github.com/VladimirKhil/SI">SiQuester</a
+			href="https://github.com/VladimirKhil/SI"
+			target="_blank"
+			rel="nofollow noreferrer noopener">SiQuester</a
 		> app is a great tool for creating custom question packs for SiGame. However,
 		it is only available on Windows and built with DotNet making it impossible to
 		use on Linux, MacOS, Android or iOS. Additionally, it has a complex user interface
