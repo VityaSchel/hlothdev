@@ -4,7 +4,7 @@
 	import TrustWalletIcon from "#lib/icons/TrustWalletIcon.svelte";
 	import SquircleThick from "#lib/SquircleThick.svelte";
 	import SvgFallback from "#lib/entities/SvgFallback.svelte";
-	import type { ClickToPay } from "../../routes/donate/consts";
+	import type { ClickToPay } from "./consts";
 
 	const wallets: {
 		key: keyof ClickToPay;
