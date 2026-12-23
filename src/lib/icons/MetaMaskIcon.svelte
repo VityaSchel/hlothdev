@@ -1,5 +1,7 @@
 <svg
 	xmlns="http://www.w3.org/2000/svg"
+	width="101"
+	height="105.05"
 	viewBox="0 0 404 420.2"
 	aria-label="MetaMask cryptocurrency wallet app logo"
 >

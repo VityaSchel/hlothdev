@@ -1,7 +1,10 @@
 <script lang="ts">
 	import LedgerLiveIcon from "#lib/icons/LedgerLiveIcon.svelte";
+	import LedgerLiveIconRendered from "#lib/icons/LedgerLiveIcon.svelte?render";
 	import MetaMaskIcon from "#lib/icons/MetaMaskIcon.svelte";
+	import MetaMaskIconRendered from "#lib/icons/MetaMaskIcon.svelte?render";
 	import TrustWalletIcon from "#lib/icons/TrustWalletIcon.svelte";
+	import TrustWalletIconRendered from "#lib/icons/TrustWalletIcon.svelte?render";
 	import SquircleThick from "#lib/SquircleThick.svelte";
 	import SvgFallback from "#lib/entities/SvgFallback.svelte";
 	import type { ClickToPay } from "./consts";
@@ -10,10 +13,26 @@
 		key: keyof ClickToPay;
 		label: string;
 		Icon: import("svelte").Component;
+		rendered: SvgRenderResult;
 	}[] = [
-		{ key: "trustWallet", label: "Trust Wallet", Icon: TrustWalletIcon },
-		{ key: "metaMask", label: "MetaMask", Icon: MetaMaskIcon },
-		{ key: "ledgerLive", label: "Ledger Live", Icon: LedgerLiveIcon },
+		{
+			key: "trustWallet",
+			label: "Trust Wallet",
+			Icon: TrustWalletIcon,
+			rendered: TrustWalletIconRendered,
+		},
+		{
+			key: "metaMask",
+			label: "MetaMask",
+			Icon: MetaMaskIcon,
+			rendered: MetaMaskIconRendered,
+		},
+		{
+			key: "ledgerLive",
+			label: "Ledger Live",
+			Icon: LedgerLiveIcon,
+			rendered: LedgerLiveIconRendered,
+		},
 	];
 
 	let {
@@ -144,7 +163,7 @@
 				>
 					{#if clickToPay}
 						<div class="flex shrink-0 items-center pt-4">
-							{#each wallets as { key, label, Icon } (key)}
+							{#each wallets as { key, label, Icon, rendered } (key)}
 								{#if clickToPay[key]}
 									<a
 										href={clickToPay[key]}
@@ -158,7 +177,14 @@
 										rel="noopener noreferrer"
 										aria-label="Open {label}"
 									>
-										<Icon />
+										<div
+											class="h-full min-w-0 *:max-w-full"
+											style:aspect-ratio="{rendered.width} / {rendered.height}"
+										>
+											<SvgFallback {...rendered} fallback="squeeze">
+												<Icon />
+											</SvgFallback>
+										</div>
 									</a>
 								{/if}
 							{/each}
@@ -190,6 +216,7 @@
 		}
 	}
 	.safari-fix-svgs-please :global(svg) {
+		width: auto;
 		height: 100%;
 	}
 </style>
