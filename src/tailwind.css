@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+@font-face {
+	font-family: "Inter Fallback";
+	font-weight: 100 500;
+	src: local("Arial"), local("Roboto");
+	size-adjust: 107.06%;
+	ascent-override: 90.49%;
+	descent-override: 22.56%;
+	line-gap-override: 0%;
+}
+
+@font-face {
+	font-family: "Inter Fallback";
+	font-weight: 600 900;
+	src: local("Arial Bold"), local("Roboto Bold");
+}
+
 html {
 	image-rendering: smooth;
 	text-rendering: geometricPrecision;
@@ -28,8 +44,8 @@ html {
 	--color-opaque-row: #202020;
 	--emoji-font: "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 	--default-fonts:
-		-apple-system, BlinkMacSystemFont, "Inter Variable", Roboto, Helvetica,
-		Arial, sans-serif, var(--emoji-font);
+		-apple-system, BlinkMacSystemFont, "Inter Variable", "Inter Fallback",
+		Roboto, Helvetica, Arial, sans-serif, var(--emoji-font);
 	--font-sf-pro: "SF Pro", SF-Pro, var(--default-fonts);
 	--font-mono:
 		"SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
