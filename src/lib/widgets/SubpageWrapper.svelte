@@ -31,7 +31,7 @@
 		<div class="flex h-full flex-row items-center">
 			<a
 				href={backUrl}
-				aria-label="Back to previous page"
+				aria-label="Close and go to the home page"
 				class="flex h-full cursor-default items-center justify-center
 					rounded-tl-4xl pr-2 pl-4.5 text-white/55 [--svg-mask-color:#ffffff8c]
 					focus:outline-0 focus-visible:*:rounded-full focus-visible:*:outline-3
