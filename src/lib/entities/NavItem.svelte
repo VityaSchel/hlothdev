@@ -58,7 +58,7 @@
 	rel="nofollow noopener noreferrer"
 	target="_blank"
 	class={[
-		` nav-item group flex shrink-0 cursor-default flex-col items-center gap-0.75
+		` group flex shrink-0 cursor-default flex-col items-center gap-0.75
 		self-stretch pt-1.25 pb-0.75 focus-sm select-none `,
 		className,
 	]}
