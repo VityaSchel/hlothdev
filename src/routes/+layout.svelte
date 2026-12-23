@@ -4,15 +4,17 @@
 	import "@fontsource-variable/inter";
 	import Background from "#lib/widgets/Background.svelte";
 	import Nav from "#lib/widgets/Nav.svelte";
-	import { onNavigate } from "$app/navigation";
+	import { onNavigate, snapshot } from "$app/navigation";
 	import JavascriptDisabledMessage from "#lib/widgets/JavascriptDisabledMessage.svelte";
 	import ReducedMotionMessage from "#lib/widgets/ReducedMotionMessage.svelte";
 	import ReducedTransparencyMessage from "#lib/widgets/ReducedTransparencyMessage.svelte";
 	import type { LayoutProps } from "./$types";
 	import { browser } from "$app/env";
-	import { flushSync, onMount } from "svelte";
+	import { flushSync, onMount, tick } from "svelte";
 	import {
+		captureScroll,
 		playWhenSmooth,
+		restoreScroll,
 		revealSource,
 		startMorph,
 	} from "#lib/view-transition.svelte.ts";
@@ -20,8 +22,16 @@
 
 	let { children, data }: LayoutProps = $props();
 
+	snapshot({ id: "scroll", capture: captureScroll, restore: restoreScroll });
+
 	onNavigate((navigation) => {
-		if (!document.startViewTransition) return;
+		if (!document.startViewTransition) {
+			navigation.complete.then(
+				() => requestAnimationFrame(() => revealSource(navigation)),
+				() => {},
+			);
+			return;
+		}
 
 		const morph = startMorph(navigation);
 		flushSync();
@@ -31,7 +41,7 @@
 				resolve();
 				await navigation.complete;
 				morph.enter();
-				flushSync();
+				await tick();
 				revealSource(navigation);
 			});
 			transition.ready.then(playWhenSmooth, () => {});

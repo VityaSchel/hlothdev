@@ -94,17 +94,24 @@ const sourceHrefOf = ({ from, to }: OnNavigate) => {
 		: from.url.pathname;
 };
 
-const isRevealed = (element: Element) => {
+type Edges = Pick<DOMRect, "top" | "left" | "bottom" | "right">;
+
+const isCutOff = (rect: Edges, bounds: Edges) =>
+	rect.top < bounds.top ||
+	rect.left < bounds.left ||
+	rect.bottom > bounds.bottom ||
+	rect.right > bounds.right;
+
+const isOutside = (rect: Edges, bounds: Edges) =>
+	rect.bottom <= bounds.top ||
+	rect.right <= bounds.left ||
+	rect.top >= bounds.bottom ||
+	rect.left >= bounds.right;
+
+const isRevealed = (element: Element, isHidden: typeof isCutOff) => {
 	const rect = element.getBoundingClientRect();
-	const outside = (
-		bounds: Pick<DOMRect, "top" | "left" | "bottom" | "right">,
-	) =>
-		rect.top < bounds.top ||
-		rect.left < bounds.left ||
-		rect.bottom > bounds.bottom ||
-		rect.right > bounds.right;
-	if (outside({ top: 0, left: 0, bottom: innerHeight, right: innerWidth }))
-		return false;
+	const viewport = { top: 0, left: 0, bottom: innerHeight, right: innerWidth };
+	if (isHidden(rect, viewport)) return false;
 	for (
 		let parent = element.parentElement;
 		parent;
@@ -112,7 +119,7 @@ const isRevealed = (element: Element) => {
 	) {
 		const { overflowX, overflowY } = getComputedStyle(parent);
 		if (overflowX === "visible" && overflowY === "visible") continue;
-		if (outside(parent.getBoundingClientRect())) return false;
+		if (isHidden(rect, parent.getBoundingClientRect())) return false;
 	}
 	return true;
 };
@@ -123,10 +130,27 @@ export const revealSource = (navigation: OnNavigate) => {
 	const link = [...document.querySelectorAll("main a")].find(
 		(link) => link.getAttribute("href") === href && !link.closest("[inert]"),
 	);
-	if (!link || isRevealed(link)) return;
+	const isHidden = navigation.type === "popstate" ? isOutside : isCutOff;
+	if (!link || isRevealed(link, isHidden)) return;
 	link.scrollIntoView({
 		block: "center",
 		inline: "nearest",
 		behavior: "instant",
 	});
 };
+
+const scrollContainers = () =>
+	[...document.querySelectorAll("main, main *")].filter((element) =>
+		/auto|scroll/.test(getComputedStyle(element).overflow),
+	);
+
+export const captureScroll = () =>
+	scrollContainers().map(({ scrollLeft, scrollTop }) => ({
+		left: scrollLeft,
+		top: scrollTop,
+	}));
+
+export const restoreScroll = (positions: ReturnType<typeof captureScroll>) =>
+	scrollContainers().forEach((container, i) =>
+		container.scrollTo({ ...positions[i], behavior: "instant" }),
+	);
