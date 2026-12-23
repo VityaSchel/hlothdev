@@ -17,7 +17,7 @@
 			},
 			{
 				...image("screenshot-2"),
-				alt: "Lufin frontend screenshot with text: Uploads history / Only files sent through this browser will be shown here. The list is in localStorage: if you clear the data in localStorage, <...> deleted. Dark lines mean that the files have been been expired and are no longer available. Русский / Українська / Беларуская / English / Български / Čeština / Dansk / Nederlands / Eesti / Suomi / Français / Deutsch / Ελληνικά / Magyar / Italiano / Latviski / Lietuvių / Norsk / Polski / Português / Română / Slovenčina",
+				alt: "Lufin frontend screenshot with text: Uploads history / Only files sent through this browser will be shown here. This list is in localStorage: if you clear the data in localStorage, <...> deleted. Dark lines mean that the files have expired and are no longer available. Русский / Українська / Беларуская / English / Български / Čeština / Dansk / Nederlands / Eesti / Suomi / Français / Deutsch / Ελληνικά / Magyar / Italiano / Latviešu / Lietuvių / Norsk / Polski / Português / Română / Slovenčina",
 			},
 			{
 				...image("lufin-screenshotter"),
@@ -54,7 +54,7 @@
 	<h2>Features</h2>
 	<ul class="list-disc ps-5">
 		<li>✨ Modern neat design</li>
-		<li>📁 S3 storage support (with Cloudflare R2 compatability)</li>
+		<li>📁 S3 storage support (with Cloudflare R2 compatibility)</li>
 		<li>🌄 Rich client-side preview for</li>
 		<li>🖼️ Images</li>
 		<li>🎵 Audio</li>
@@ -76,7 +76,7 @@
 			to embed files via hotlinks
 		</li>
 		<li>🔑 Password protection</li>
-		<li>👀 Delete at first downlaod</li>
+		<li>👀 Delete at first download</li>
 		<li>🗃️ Client-side archive generation before uploading</li>
 		<li>📸 Client-side image compression</li>
 		<li>✏️ Automatic file renaming with option to keep original filenames</li>
@@ -110,7 +110,7 @@
 	<p>
 		Firefox-based browser extension for taking full-screen, partial, full-screen
 		cropped screenshots, with a built-in image editor and an option to instantly
-		upload to your choosen lufin instance. Free, no ads, no trackers, no
-		metrics, 100% opensource.
+		upload to your chosen lufin instance. Free, no ads, no trackers, no metrics,
+		100% opensource.
 	</p>
 {/snippet}

@@ -49,9 +49,9 @@
 	<h2>Design</h2>
 	<p>
 		The website was designed to be accessible for people with any background in
-		crypto and finance management. It's simple design allows anyone to publish
-		an order. Registration does not require KYC procedures, so a visitor can
-		start trading assets right away.
+		crypto and finance management. Its simple design allows anyone to publish an
+		order. Registration does not require KYC procedures, so a visitor can start
+		trading assets right away.
 	</p>
 	<p>
 		The visual design is minimalistic and clean, powered by shadcn/ui components
@@ -105,8 +105,8 @@
 	<p>
 		I also created a custom web-based Nock GUI wallet frontend for our
 		production and staging wallets for easier testing and funds management. I
-		deployed two instances of RabbitMQ with custom rules, services, exchanges,
-		queues
+		deployed two instances of RabbitMQ with custom rules, services, exchanges
+		and queues.
 	</p>
 	<h2>Reception</h2>
 	<p>
@@ -119,6 +119,6 @@
 		As of September 2025, the exchange owner made a decision to wait with
 		marketing efforts until Nockchain implements its own atomic swap protocol.
 		After that, the plan is to transition to a fully decentralized exchange
-		(DEX) without holding custody of traders funds.
+		(DEX) without holding custody of traders' funds.
 	</p>
 {/snippet}

@@ -29,8 +29,8 @@
 {#snippet description()}
 	<p>
 		Unofficial Grindr client, free, libre, open source, privacy-focused and
-		community-driven. Built with with Svelte, TypeScript, Tauri and Rust to keep
-		up with Grindr updates and releases to multiple platforms. Released in March
+		community-driven. Built with Svelte, TypeScript, Tauri and Rust to keep up
+		with Grindr updates and releases to multiple platforms. Released in March
 		2026, it now has over 125k downloads and thousands of collaborators in
 		Matrix and git forge.
 	</p>
