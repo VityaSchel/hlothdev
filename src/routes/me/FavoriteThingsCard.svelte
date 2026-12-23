@@ -198,27 +198,29 @@
 	.scrollbar-invisible {
 		scrollbar-width: none;
 	}
-	@supports (animation-timeline: view(x)) {
-		:global {
-			.animate-scroll img {
-				animation-timeline: view(x);
-				animation-name: appear;
-				animation-direction: alternate;
-				animation-fill-mode: both;
-				animation-duration: 1ms;
+	@media (prefers-reduced-motion: no-preference) {
+		@supports (animation-timeline: view(x)) {
+			:global {
+				.animate-scroll img {
+					animation-timeline: view(x);
+					animation-name: appear;
+					animation-direction: alternate;
+					animation-fill-mode: both;
+					animation-duration: 1ms;
+				}
 			}
-		}
-		@keyframes appear {
-			0% {
-				transform: scale(0.85);
-			}
+			@keyframes appear {
+				0% {
+					transform: scale(0.85);
+				}
 
-			50% {
-				transform: scale(1);
-			}
+				50% {
+					transform: scale(1);
+				}
 
-			100% {
-				transform: scale(0.85);
+				100% {
+					transform: scale(0.85);
+				}
 			}
 		}
 	}
