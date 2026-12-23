@@ -9,6 +9,7 @@
 
 <script lang="ts">
 	import { browser } from "$app/env";
+	import type { Picture } from "@sveltejs/enhanced-img";
 
 	let {
 		icon,
@@ -19,7 +20,7 @@
 		link,
 		selectedNavItem = $bindable(),
 	}: {
-		icon: string;
+		icon: Picture;
 		name: string;
 		highlight?: boolean;
 		link: string;
@@ -101,11 +102,12 @@
 	title={browser ? undefined : name}
 	aria-label={name}
 >
-	<img
+	<enhanced:img
 		src={icon}
 		{alt}
 		width="50"
 		height="50"
+		sizes="50px"
 		class={{ "brightness-48": pressed }}
 	/>
 	{#if highlight && showHighlight}

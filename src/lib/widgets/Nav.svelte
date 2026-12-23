@@ -5,11 +5,11 @@
 	import Tooltip from "#lib/ui/Tooltip.svelte";
 	import { subdomainUrl } from "#lib/utils.ts";
 	import { profile, resolveHref, type ProfileLink } from "#lib/profile.ts";
-	import forgejoIcon from "#lib/assets/dock-icons/forgejo.webp?no-inline";
-	import elementIcon from "#lib/assets/dock-icons/element.webp?no-inline";
-	import telegramIcon from "#lib/assets/dock-icons/telegram.webp?no-inline";
-	import mailIcon from "#lib/assets/dock-icons/mail.webp?no-inline";
-	import blogIcon from "#lib/assets/dock-icons/blog.webp?no-inline";
+	import forgejoIcon from "#lib/assets/dock-icons/forgejo.webp?enhanced&w=50;100;150;200&quality=90";
+	import elementIcon from "#lib/assets/dock-icons/element.webp?enhanced&w=50;100;150;200&quality=90";
+	import telegramIcon from "#lib/assets/dock-icons/telegram.webp?enhanced&w=50;100;150;200&quality=90";
+	import mailIcon from "#lib/assets/dock-icons/mail.webp?enhanced&w=50;100;150;200&quality=90";
+	import blogIcon from "#lib/assets/dock-icons/blog.webp?enhanced&w=50;100;150;200&quality=90";
 
 	let selectedNavItem: SelectedNavItem | null = $state(null);
 
