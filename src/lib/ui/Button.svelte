@@ -3,11 +3,10 @@
 		ClassValue,
 		HTMLAnchorAttributes,
 		HTMLAttributes,
-		HTMLButtonAttributes,
 	} from "svelte/elements";
 
 	let {
-		element = "button",
+		element,
 		children,
 		containerClass,
 		variant = "xl",
@@ -19,7 +18,6 @@
 		children: import("svelte").Snippet;
 	} & (
 		| ({ element: "a" } & HTMLAnchorAttributes)
-		| ({ element?: "button" } & HTMLButtonAttributes)
 		| ({ element: "span" } & HTMLAttributes<HTMLSpanElement>)
 	) = $props();
 </script>
