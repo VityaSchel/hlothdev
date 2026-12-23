@@ -3,7 +3,13 @@ import { moreOfMeWebsite } from "./moreofme-website.svelte";
 import { undditWebsite } from "./unddit-website.svelte";
 import { sipackerWebsite } from "./sipacker-website.svelte";
 
+import { forkejoProject } from "./forkejo-project.svelte";
+import { atDeadOfNightModsProject } from "./at-dead-of-night-mods-project.svelte";
+import { buckshotRouletteProject } from "./buckshot-roulette-project.svelte";
 import { lufinProject } from "./lufin-project.svelte";
+import { sessionJsProject } from "./session-js-project.svelte";
+import { forgejoActionsOrchestratorProject } from "./forgejo-actions-orchestrator-project.svelte";
+import { anubisUnbrandedProject } from "./anubis-unbranded-project.svelte";
 import { jswitcherProject } from "./jswitcher-project.svelte";
 
 import type { ProjectId } from "#lib/showcase/index.ts";
@@ -34,6 +40,12 @@ export const showcase = {
 	unddit: undditWebsite,
 	sipacker: sipackerWebsite,
 
+	forkejo: forkejoProject,
+	"at-dead-of-night-mods": atDeadOfNightModsProject,
+	"buckshot-roulette": buckshotRouletteProject,
 	lufin: lufinProject,
+	"session-js": sessionJsProject,
+	"forgejo-actions-orchestrator": forgejoActionsOrchestratorProject,
+	"anubis-unbranded": anubisUnbrandedProject,
 	jswitcher: jswitcherProject,
 } satisfies Record<ProjectId, ShowcaseItem>;

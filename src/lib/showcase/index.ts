@@ -6,7 +6,13 @@ export const websiteNames = {
 } as const;
 
 export const projectNames = {
-	lufin: "Lufin E2EE File Sharing",
+	forkejo: "Forkejo",
+	"at-dead-of-night-mods": "At Dead Of Night mods",
+	"buckshot-roulette": "Buckshot Roulette macOS port",
+	lufin: "Lufin — E2EE file-sharing",
+	"session-js": "Session.js",
+	"forgejo-actions-orchestrator": "Forgejo Actions Orchestrator",
+	"anubis-unbranded": "Anubis Unbranded",
 	jswitcher: "JSwitcher Figma plugin",
 } as const;
 
