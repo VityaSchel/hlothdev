@@ -34,9 +34,4 @@
 	main {
 		box-shadow: 0 14px 80px 0 rgba(0, 0, 0, 0.6);
 	}
-	@media (max-height: 200px) {
-		main {
-			display: none;
-		}
-	}
 </style>
