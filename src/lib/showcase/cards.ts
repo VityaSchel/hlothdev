@@ -17,10 +17,6 @@ const placeholders = import.meta.glob<ShowcaseImage["lqip"]>(
 	{ eager: true, import: "default", query: "?lqip" },
 );
 
-const directories: Partial<Record<ProjectId, string>> = {
-	bes: "business-estate-solutions",
-};
-
 export type ShowcaseCardData = {
 	id: ProjectId;
 	name: string;
@@ -30,7 +26,7 @@ export type ShowcaseCardData = {
 const toCards = (names: Partial<Record<ProjectId, string>>) =>
 	Object.entries(names).map(([key, name]): ShowcaseCardData => {
 		const id = key as ProjectId;
-		const path = `../assets/showcase/${directories[id] ?? id}/banner.webp`;
+		const path = `../assets/showcase/${id}/banner.webp`;
 		if (!(path in banners)) throw new Error(`Missing showcase banner ${path}`);
 		return {
 			id,

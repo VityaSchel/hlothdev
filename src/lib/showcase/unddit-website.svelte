@@ -57,7 +57,6 @@
 	</p>
 	<p>
 		In mid 2025 I had to stop working with this client who maintains PullPush
-		because of harassment, unethical behavior and significant underpayment. Read
-		more on <a href="/showcase/ryo-coin">RYO Coin page</a> in showcase.
+		because of harassment, unethical behavior and significant underpayment.
 	</p>
 {/snippet}
