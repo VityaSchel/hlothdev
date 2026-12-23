@@ -3,7 +3,7 @@
 My personal website tells my story, outlines my achievements, contains resources to donate to me and provides ways to contact me.
 
 <img alt="Screenshot with the homepage" src="./docs/hloth-dev-screenshot-1.webp" width="49%" />
-<img alt="Screenshot with the donate page" src="./docs/hloth-dev-screenshot-2.webp" width="49%" />
+<img alt="Screenshot with the about me page" src="./docs/hloth-dev-screenshot-2.webp" width="49%" />
 
 Visit the website: [hloth.dev](https://hloth.dev) · Tor: [hlothdevzkti6suoksy7lcy7hmpxnr3msu5waokzaslsi2mnx5ouu4qd.onion](http://hlothdevzkti6suoksy7lcy7hmpxnr3msu5waokzaslsi2mnx5ouu4qd.onion)
 
@@ -17,11 +17,14 @@ Visit the website: [hloth.dev](https://hloth.dev) · Tor: [hlothdevzkti6suoksy7l
 - All transitions are made using CSS and View Transition API
 - Respects `prefers-reduced-motion`
 - Respects `prefers-reduced-transparency`
+- Respects `prefers-contrast` and `forced-colors` (Windows contrast themes)
+- Respects data saver settings by not loading the background video
 - Fully accessible with `aria-label`s, screen reader enhancements and keyboard navigation
 - Semantically correct markup, checked by Svelte
 - Designed entirely by me
 - Content of the website is separated from the technical resume
-- Takes full advantage of Retina screens by displaying all rasterized graphic elements in 2x size and applying subpixel outline/shadow effects
+- My profile, links and showcase are also available as JSON at [/profile.json](https://hloth.dev/profile.json)
+- Takes full advantage of Retina screens by serving images in several sizes, up to 4x for the Dock icons, and applying subpixel outline/shadow effects
 
 Feel free to review the code and contact me if you have any questions!
 
@@ -32,7 +35,6 @@ Ways to contact me securely:
 - **Preferred contact method**: via Matrix ([@hloth:hloth.dev](https://matrix.to/#/@hloth:hloth.dev))
 - Create a **"secret"** Telegram dialogue and send a message to ([@hlothdev](https://t.me/hlothdev))
 - Send me a **PGP-encrypted mail** to my self-hosted email server ([hi@hloth.dev](mailto:hi@hloth.dev))
-- Send me a message in [Session messenger](https://getsession.org) (my ONS is `hloth`, my Session/Account ID is `057aeb66e45660c3bdfb7c62706f6440226af43ec13f3b6f899c1dd4db1b8fce5b`)
 
 <details> 
   <summary>My PGP public key for encrypting your messages and verifying my signature</summary>
@@ -61,7 +63,7 @@ AP9cl51RDYKv0nJYrhLlD4xIogDNlHqsCvRfjT2q8FokCQ==
 
 [hloth.dev/donate](https://hloth.dev/donate) · Tor: [hlothdevzkti6suoksy7lcy7hmpxnr3msu5waokzaslsi2mnx5ouu4qd.onion/donate](http://hlothdevzkti6suoksy7lcy7hmpxnr3msu5waokzaslsi2mnx5ouu4qd.onion/donate)
 
-PGP-signed list of my crypto wallets: [hloth.dev/donate-pgp-signed.txt](https://hloth.dev/donate-pgp-signed.txt) · Tor: [hlothdevzkti6suoksy7lcy7hmpxnr3msu5waokzaslsi2mnx5ouu4qd.onion/donate-pgp-signed.txt](http://hlothdevzkti6suoksy7lcy7hmpxnr3msu5waokzaslsi2mnx5ouu4qd.onion/donate-pgp-signed.txt)
+PGP-signed list of my crypto wallets and IBAN: [hloth.dev/donate-pgp-signed.txt](https://hloth.dev/donate-pgp-signed.txt) · Tor: [hlothdevzkti6suoksy7lcy7hmpxnr3msu5waokzaslsi2mnx5ouu4qd.onion/donate-pgp-signed.txt](http://hlothdevzkti6suoksy7lcy7hmpxnr3msu5waokzaslsi2mnx5ouu4qd.onion/donate-pgp-signed.txt)
 
 ## Acknowledgements
 
