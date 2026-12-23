@@ -57,9 +57,12 @@
 		class="absolute inset-0 overflow-auto bg-black/70 transition-transform
 			duration-300 ease-out backface-hidden motion-safe:-rotate-y-180
 			motion-safe:group-focus-within:rotate-y-0
-			motion-safe:group-hover:rotate-y-0 motion-reduce:opacity-0
-			motion-reduce:transition-opacity
+			motion-safe:group-hover:rotate-y-0 motion-reduce:pointer-events-none
+			motion-reduce:opacity-0 motion-reduce:transition-[opacity,pointer-events]
+			motion-reduce:transition-discrete motion-reduce:delay-[0s,300ms]
+			motion-reduce:group-focus-within:pointer-events-auto
 			motion-reduce:group-focus-within:opacity-100
+			motion-reduce:group-hover:pointer-events-auto
 			motion-reduce:group-hover:opacity-100"
 	>
 		<p
