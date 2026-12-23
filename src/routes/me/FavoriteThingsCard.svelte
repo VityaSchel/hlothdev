@@ -161,6 +161,7 @@
 							draggable="false"
 							width="508"
 							height="246"
+							loading={i > cardInViewport + 1 ? "lazy" : "eager"}
 						/>
 					</svelte:element>
 				</div>
