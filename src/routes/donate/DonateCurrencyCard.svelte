@@ -103,6 +103,8 @@
 							[`select-all not-group-hover:whitespace-nowrap
 							group-focus-within:whitespace-normal! focus:outline-0
 							focus-visible:bg-stone-500/50 focus-visible:outline-0
+							contrast-more:focus-visible:underline
+							forced-colors:focus-visible:underline
 							no-hover:whitespace-normal!`]: collapseAddress,
 						}}
 						role="textbox"
@@ -147,7 +149,11 @@
 									<a
 										href={clickToPay[key]}
 										class="safari-fix-svgs-please flex h-7.25 w-auto px-2
-											focus:bg-stone-500/50 focus:outline-0 px980:h-10"
+											-outline-offset-2 focus:bg-stone-500/50 focus:outline-0
+											contrast-more:focus-visible:outline-2
+											contrast-more:focus-visible:outline-white px980:h-10
+											forced-colors:focus-visible:outline-2
+											forced-colors:focus-visible:outline-[Highlight]"
 										target="_blank"
 										rel="noopener noreferrer"
 										aria-label="Open {label}"
