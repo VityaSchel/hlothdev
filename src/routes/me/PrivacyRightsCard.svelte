@@ -84,7 +84,6 @@
 					opacity-0 transition-opacity duration-300 group-hover:opacity-100
 					has-focus-within:opacity-100 contrast-more:text-neutral-800
 					no-hover:opacity-100"
-				aria-label="Photo attribution"
 			>
 				Photo by <a
 					href="https://unsplash.com/@srhhrbch"

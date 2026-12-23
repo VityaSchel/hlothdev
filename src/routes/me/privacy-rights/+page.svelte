@@ -34,10 +34,7 @@
 				class="top-0 left-0 z-1 flex shrink-0 items-center gap-8 px680:sticky"
 			>
 				<CloseSubpageLink />
-				<span
-					class="text-sm tracking-[-0.03px] text-[#4D4D4D] lg:text-base"
-					aria-label="Photo attribution"
-				>
+				<span class="text-sm tracking-[-0.03px] text-[#4D4D4D] lg:text-base">
 					Photo by <a
 						href="https://unsplash.com/@srhhrbch"
 						class="font-medium"

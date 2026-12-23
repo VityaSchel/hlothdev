@@ -22,7 +22,6 @@
 				transition-opacity duration-300 text-shadow-black/50 text-shadow-lg
 				group-hover:opacity-100 has-focus-within:opacity-100
 				no-hover:opacity-100"
-			aria-label="Photo attribution"
 		>
 			Photo by <a
 				href="https://unsplash.com/@mrtrevorwu"

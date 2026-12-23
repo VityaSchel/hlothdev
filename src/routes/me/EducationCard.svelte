@@ -14,13 +14,11 @@
 		px580:row-start-7 px580:row-end-9 lg:col-start-7 lg:col-end-9 lg:row-start-4
 		lg:row-end-6 px1180:col-start-9 px1180:col-end-11 px1180:row-start-3
 		px1180:row-end-5"
-	aria-label="Education – read an article about 10 y.o. me"
 >
 	<GridCard
 		size="lg"
 		bg="url({bg}), url({bgLqip.lqip})"
 		class="size-full bg-neutral-600 bg-cover text-white"
-		aria-label="Background image: photo of me at 10 years old, sitting in front of my old laptop typing code, screen displays three colorful interface buttons from one of my programs"
 	>
 		<div
 			class="flex size-full flex-col justify-end gap-[0.39cqw] px-[5.90cqw]
@@ -47,3 +45,8 @@
 		</div>
 	</GridCard>
 </a>
+<span
+	class="sr-only"
+	role="img"
+	aria-label="Background image: photo of me at 10 years old, sitting in front of my old laptop typing code, screen displays three colorful interface buttons from one of my programs"
+></span>

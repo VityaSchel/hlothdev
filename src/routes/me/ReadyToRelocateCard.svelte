@@ -31,7 +31,6 @@
 			contrast-more:no-hover:before:from-black/65
 			contrast-more:no-hover:before:to-transparent
 			contrast-more:no-hover:before:to-60%"
-		aria-label="Background image: photo of me from my back standing in front of a chinese temple titled 三洞講法堂 (roughly translates to Hall of Preaching the Teachings of the Three Caverns), part of City God Temple of Shanghai, located in the city of Shanghai, China"
 		bg="url({bg}), url({bgLqip.lqip})"
 	>
 		<h2
@@ -51,6 +50,11 @@
 		>
 			Tap to reveal
 		</span>
+		<span
+			class="sr-only"
+			role="img"
+			aria-label="Background image: photo of me from my back standing in front of a chinese temple titled 三洞講法堂 (roughly translates to Hall of Preaching the Teachings of the Three Caverns), part of City God Temple of Shanghai, located in the city of Shanghai, China"
+		></span>
 	</GridCard>
 	<GridCard
 		size="xs"

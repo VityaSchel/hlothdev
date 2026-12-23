@@ -32,7 +32,6 @@
 		cursor-default rounded-2xl focus-lg md:flex-743"
 	style:--morph-name="me"
 	style:view-transition-name={morphName("me")}
-	aria-label="{profile.name} – about me"
 >
 	<Squircle
 		class="bg-black/10 contrast-more:bg-black/55"
@@ -62,7 +61,7 @@
 					class="text-[8cqi] leading-[6cqi] font-bold tracking-[-0.1px]
 						text-thick-typography px420:text-[7cqi]"
 				>
-					{profile.name}
+					{profile.name} <span class="sr-only">– about me</span>
 				</h2>
 				<h3
 					class="text-[5cqi] leading-[4.5cqi] font-bold tracking-[-0.2px]

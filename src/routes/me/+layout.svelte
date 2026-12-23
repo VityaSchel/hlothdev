@@ -42,6 +42,7 @@
 						px580:max-w-none lg:aspect-1064/682 px1180:aspect-1334/540
 						px1180:h-135 px1180:max-h-full px1180:w-auto`,
 			]}
+			role="group"
 			aria-label={isSubpage ? "Subpage" : "Grid of cards"}
 		>
 			<div

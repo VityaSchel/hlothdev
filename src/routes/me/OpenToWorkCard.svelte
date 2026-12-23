@@ -13,7 +13,7 @@
 		px1180:row-end-2"
 	aria-label="Open to work – my LinkedIn profile"
 >
-	<GridCard size="xs" class="size-full overflow-clip" aria-label="Open to work">
+	<GridCard size="xs" class="size-full overflow-clip">
 		<enhanced:img
 			src="#lib/assets/open-to-work.webp"
 			style="background-image: url({bgLqip.lqip})"

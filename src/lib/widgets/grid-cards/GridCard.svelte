@@ -72,6 +72,7 @@
 </script>
 
 <div
+	role={props["aria-label"] ? "group" : undefined}
 	{...props}
 	class={[
 		preset.class,
