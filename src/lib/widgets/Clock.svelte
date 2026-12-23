@@ -7,22 +7,20 @@
 
 	let {
 		utcOffsetHours,
-		utcOffsetMinutes,
 		timezone,
 	}: {
 		utcOffsetHours: number;
-		utcOffsetMinutes: number;
 		timezone: string;
 	} = $props();
 
 	const now = new Date();
 	const time = $derived.by(() => {
-		const minutes = now.getUTCMinutes() + utcOffsetMinutes;
-		const seconds = now.getUTCSeconds();
+		const seconds = now.getUTCSeconds() + now.getUTCMilliseconds() / 1000;
+		const minutes = now.getUTCMinutes() + seconds / 60;
 		return {
 			hours: now.getUTCHours() + utcOffsetHours + minutes / 60,
-			minutes: minutes + seconds / 60,
-			seconds: seconds + now.getUTCMilliseconds() / 1000,
+			minutes,
+			seconds,
 		};
 	});
 </script>

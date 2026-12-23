@@ -3,11 +3,8 @@
 	import Clock from "#lib/widgets/Clock.svelte";
 	import { getEuropeanTzOffset } from "#lib/cet-cest.ts";
 
-	const utcOffsetHours: number = getEuropeanTzOffset();
-	const utcOffsetMinutes: number = 0;
-	const timezone = `UTC${utcOffsetHours >= 0 ? "+" : ""}${utcOffsetHours}${
-		utcOffsetMinutes ? ":" + utcOffsetMinutes.toString().padStart(2, "0") : ""
-	}`;
+	const utcOffsetHours = getEuropeanTzOffset();
+	const timezone = `UTC+${utcOffsetHours}`;
 </script>
 
 <GridCard
@@ -28,7 +25,7 @@
 			class="flex aspect-square h-auto max-h-full w-full items-center
 				justify-center"
 		>
-			<Clock {utcOffsetHours} {utcOffsetMinutes} {timezone} />
+			<Clock {utcOffsetHours} {timezone} />
 		</div>
 	</div>
 </GridCard>
