@@ -99,6 +99,34 @@
 	let touchEndTimer: ReturnType<typeof setTimeout> | null = $state(null);
 </script>
 
+{#snippet arrow(label: "Previous" | "Next", target: number)}
+	<a
+		href="#favorite-thing-{target}"
+		class={[
+			`pointer-events-auto sticky flex size-6 cursor-default items-center
+			justify-center rounded-full bg-black/50 active:bg-black/70
+			forced-colors:border transparency-reduce:bg-neutral-800`,
+			label === "Next" ? "right-2 ml-auto" : "left-2",
+		]}
+		aria-label="{label} favorite thing"
+		tabindex="-1"
+		draggable="false"
+		onclick={(event) => {
+			event.preventDefault();
+			scrollContainer.scrollTo({ left: target * (width + 1) });
+		}}
+	>
+		<span
+			class={[
+				"size-2 border-t-2 border-r-2 border-white",
+				label === "Next"
+					? "-translate-x-0.5 rotate-45"
+					: "translate-x-0.5 -rotate-135",
+			]}
+		></span>
+	</a>
+{/snippet}
+
 <div
 	class="@container-size col-start-1 col-end-3 row-start-13 row-end-14
 		text-white select-none px580:row-start-6 px580:row-end-7 lg:col-start-3
@@ -131,7 +159,7 @@
 		<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
 		<div
 			class="scrollbar-invisible absolute inset-0 flex snap-x snap-mandatory
-				gap-px overflow-auto"
+				gap-px overflow-auto motion-safe:scroll-smooth"
 			bind:this={scrollContainer}
 			onscroll={() => (scroll = scrollContainer.scrollLeft)}
 			tabindex="0"
@@ -140,7 +168,11 @@
 			style:clip-path={clipPath}
 		>
 			{#each images as { src, lqip, alt, href }, i (i)}
-				<div class="size-full shrink-0 snap-center" role="listitem">
+				<div
+					id="favorite-thing-{i}"
+					class="relative size-full shrink-0 snap-center scroll-mt-[40vh]"
+					role="listitem"
+				>
 					<svelte:element
 						this={href ? "a" : "div"}
 						rel={href ? "noopener noreferrer" : undefined}
@@ -164,6 +196,18 @@
 							loading={i > cardInViewport + 1 ? "lazy" : "eager"}
 						/>
 					</svelte:element>
+					<div
+						class="pointer-events-none absolute inset-0 hidden items-center
+							transition-opacity duration-300 group-hover:flex
+							starting:opacity-0"
+					>
+						{#if i > 0}
+							{@render arrow("Previous", i - 1)}
+						{/if}
+						{#if i < images.length - 1}
+							{@render arrow("Next", i + 1)}
+						{/if}
+					</div>
 				</div>
 			{/each}
 		</div>
