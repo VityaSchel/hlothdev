@@ -45,7 +45,11 @@
 					</a>
 				</span>
 			</nav>
-			<div class="mask-t-from-95% pt-3 focus-scrollable px680:overflow-auto">
+			<div
+				class="pt-3 focus-scrollable px680:overflow-auto
+					px680:mask-t-from-[max(95%,100%-1.5rem)]
+					px680:contrast-more:mask-none"
+			>
 				<div
 					class="content flex max-w-full flex-col font-compact-display
 						leading-4.75 font-medium lg:w-100 px1150:w-125 px1300:w-137.5
