@@ -1,2 +1,3 @@
 bun x lint-staged
-svelte-kit sync || echo ''
+bun run check
+bun run test
