@@ -5,7 +5,7 @@
 
 	const { image } = showcaseImages("sipacker");
 
-	export const sipackerWebsite: ShowcaseItem = {
+	export const sipackerProject: ShowcaseItem = {
 		id: "sipacker",
 		description,
 		shortDescription: "A PWA for creating playable SiGame custom packs",
@@ -46,7 +46,8 @@
 			href="https://vladimirkhil.com/si/game"
 			target="_blank"
 			rel="nofollow noreferrer noopener">SiGame</a
-		>, a popular open-source online quiz game app.
+		>, a popular open-source online quiz game app. Released in 2021 as my school
+		graduation project.
 	</p>
 	<h2>The problem</h2>
 	<p>

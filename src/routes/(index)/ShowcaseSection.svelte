@@ -13,7 +13,7 @@
 		scrolled ? "border-white/10" : "border-transparent",
 	]}
 	onscroll={(e) => (scrolled = e.currentTarget.scrollTop > 0)}
-	aria-label="Showcase section with my projects"
+	aria-label="Showcase section with my apps and projects"
 >
 	{@render children()}
 </div>

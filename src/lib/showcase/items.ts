@@ -1,7 +1,10 @@
-import { nockTradeWebsite } from "./nock-trade-website.svelte";
-import { moreOfMeWebsite } from "./moreofme-website.svelte";
-import { undditWebsite } from "./unddit-website.svelte";
-import { sipackerWebsite } from "./sipacker-website.svelte";
+import { openGrindApp } from "./open-grind-app.svelte";
+import { telementApp } from "./telement-app.svelte";
+import { valegramApp } from "./valegram-app.svelte";
+import { nativeNoteApp } from "./native-note-app.svelte";
+import { nativeAerialsApp } from "./native-aerials-app.svelte";
+import { nativePasskeyApp } from "./native-passkey-app.svelte";
+import { zaragozaTarjetaBusApp } from "./zaragoza-tarjeta-bus-app.svelte";
 
 import { forkejoProject } from "./forkejo-project.svelte";
 import { atDeadOfNightModsProject } from "./at-dead-of-night-mods-project.svelte";
@@ -10,6 +13,11 @@ import { lufinProject } from "./lufin-project.svelte";
 import { sessionJsProject } from "./session-js-project.svelte";
 import { forgejoActionsOrchestratorProject } from "./forgejo-actions-orchestrator-project.svelte";
 import { anubisUnbrandedProject } from "./anubis-unbranded-project.svelte";
+import { sipackerProject } from "./sipacker-project.svelte";
+
+import { nockTradeWebsite } from "./nock-trade-website.svelte";
+import { moreOfMeWebsite } from "./moreofme-website.svelte";
+import { undditWebsite } from "./unddit-website.svelte";
 import { jswitcherProject } from "./jswitcher-project.svelte";
 
 import type { ProjectId } from "#lib/showcase/index.ts";
@@ -35,10 +43,13 @@ export type ShowcaseItem = {
 };
 
 export const showcase = {
-	"nock-trade": nockTradeWebsite,
-	moreofme: moreOfMeWebsite,
-	unddit: undditWebsite,
-	sipacker: sipackerWebsite,
+	"open-grind": openGrindApp,
+	telement: telementApp,
+	valegram: valegramApp,
+	"native-note": nativeNoteApp,
+	"native-aerials": nativeAerialsApp,
+	"native-passkey": nativePasskeyApp,
+	"zaragoza-tarjeta-bus": zaragozaTarjetaBusApp,
 
 	forkejo: forkejoProject,
 	"at-dead-of-night-mods": atDeadOfNightModsProject,
@@ -47,5 +58,10 @@ export const showcase = {
 	"session-js": sessionJsProject,
 	"forgejo-actions-orchestrator": forgejoActionsOrchestratorProject,
 	"anubis-unbranded": anubisUnbrandedProject,
+	sipacker: sipackerProject,
+
+	"nock-trade": nockTradeWebsite,
+	moreofme: moreOfMeWebsite,
+	unddit: undditWebsite,
 	jswitcher: jswitcherProject,
 } satisfies Record<ProjectId, ShowcaseItem>;

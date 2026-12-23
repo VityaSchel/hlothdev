@@ -4,7 +4,7 @@
 	import ResumeCard from "./ResumeCard.svelte";
 	import DonateCard from "./DonateCard.svelte";
 	import OnionMirrorCard from "./OnionMirrorCard.svelte";
-	import WebsitesSection from "./WebsitesSection.svelte";
+	import AppsSection from "./AppsSection.svelte";
 	import ProjectsSection from "./ProjectsSection.svelte";
 	import ShowcaseSection from "./ShowcaseSection.svelte";
 	import PageMetadata from "#lib/widgets/PageMetadata.svelte";
@@ -36,7 +36,7 @@
 			</div>
 		</div>
 		<ShowcaseSection>
-			<WebsitesSection />
+			<AppsSection />
 			<ProjectsSection />
 		</ShowcaseSection>
 	</div>

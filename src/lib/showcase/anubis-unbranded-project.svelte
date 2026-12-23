@@ -58,10 +58,7 @@
 		new Anubis versions, builds the releases and attests their provenance.
 	</p>
 	<p>
-		<a
-			href="https://opengrind.org"
-			rel="noopener noreferrer nofollow"
-			target="_blank">Open Grind</a
-		> uses it for the challenge page in the screenshot.
+		<a href="/showcase/open-grind">Open Grind</a> uses it for the challenge page in
+		the screenshot.
 	</p>
 {/snippet}

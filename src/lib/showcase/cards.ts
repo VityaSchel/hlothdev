@@ -1,9 +1,5 @@
 import type { Picture } from "@sveltejs/enhanced-img";
-import {
-	projectNames,
-	websiteNames,
-	type ProjectId,
-} from "#lib/showcase/index.ts";
+import { appNames, projectNames, type ProjectId } from "#lib/showcase/index.ts";
 import type { ShowcaseImage } from "#lib/showcase/items.ts";
 
 const banners = import.meta.glob<Picture>("../assets/showcase/*/banner.webp", {
@@ -35,5 +31,5 @@ const toCards = (names: Partial<Record<ProjectId, string>>) =>
 		};
 	});
 
-export const websites = toCards(websiteNames);
+export const apps = toCards(appNames);
 export const projects = toCards(projectNames);
