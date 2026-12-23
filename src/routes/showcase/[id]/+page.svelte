@@ -93,7 +93,7 @@
 			color: oklch(80.9% 0.105 251.813);
 		}
 	}
-	article :global(p + p) {
+	article :global(:is(p, ul) + p) {
 		margin-top: 0.5rem;
 	}
 </style>
