@@ -84,7 +84,7 @@
 						Trusting your data to cloud means trusting whoever hosts it. I
 						prefer self-hosting on infrastructure that I can control. Same
 						mindset shapes my approach to web: I make websites that respect
-						visitors decision to enable JavaScript, design them with privacy in
+						visitors’ decision to enable JavaScript, design them with privacy in
 						mind and host some of them in the Tor onion network under the <a
 							href="http://{torDomain}/me"
 							rel="nofollow noreferrer noopener"
