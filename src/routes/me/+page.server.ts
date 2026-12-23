@@ -1,6 +1,7 @@
 import { cache } from "./cache.server";
 
 const cacheLifetime = 5 * 60 * 1000;
+const retryDelay = 30 * 1000;
 const fetchTimeout = 3000;
 
 async function fetchRepositoriesCount() {
@@ -8,7 +9,11 @@ async function fetchRepositoriesCount() {
 		"https://git.hloth.dev/api/v1/users/hloth/repos?limit=1",
 		{ signal: AbortSignal.timeout(fetchTimeout) },
 	);
-	return response.headers.get("X-Total-Count");
+	const count = response.headers.get("X-Total-Count");
+	if (!response.ok || !count) {
+		throw new Error(`No repositories count, status ${response.status}`);
+	}
+	return count;
 }
 
 async function refreshRepositoriesCount() {
@@ -17,8 +22,8 @@ async function refreshRepositoriesCount() {
 		return null;
 	});
 	cache.gitRepositoriesCount = {
-		value: count || "git",
-		expiresAt: Date.now() + cacheLifetime,
+		value: count ?? cache.gitRepositoriesCount?.value ?? null,
+		expiresAt: Date.now() + (count ? cacheLifetime : retryDelay),
 	};
 }
 
