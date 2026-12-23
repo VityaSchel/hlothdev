@@ -3,31 +3,31 @@
 
 	const sizes = {
 		xs: {
-			class: "col-span-1 row-span-1 rounded-[11.76%]",
+			class: "rounded-[11.76%]",
 			cornerRadius: 0.1176470588,
 			cornerSmoothing: 1,
 			inlineRadius: false,
 		},
 		sm: {
-			class: "col-span-2 row-span-1 text-white",
+			class: "text-white",
 			cornerRadius: 0.125984252,
 			cornerSmoothing: 0.6,
 			inlineRadius: false,
 		},
 		md: {
-			class: "col-span-3 row-span-1 font-semibold text-white",
+			class: "font-semibold text-white",
 			cornerRadius: 0.0822622108,
 			cornerSmoothing: 0.6,
 			inlineRadius: false,
 		},
 		lg: {
-			class: "col-span-2 row-span-2 text-black",
+			class: "text-black",
 			cornerRadius: 0.05118110236,
 			cornerSmoothing: 0.6,
 			inlineRadius: true,
 		},
 		xl: {
-			class: "col-span-3 row-span-3 bg-neutral-200",
+			class: "bg-neutral-200",
 			cornerRadius: 0.1375,
 			cornerSmoothing: 0.6,
 			inlineRadius: true,
