@@ -3,6 +3,7 @@
 	import PageMetadata from "#lib/widgets/PageMetadata.svelte";
 	import GreetingsCard from "../GreetingsCard.svelte";
 	import CloseSubpageLink from "../CloseSubpageLink.svelte";
+	import meInPinkHat from "#lib/assets/me-in-pink-hat.webp?enhanced";
 	import meInPinkHatLqip from "#lib/assets/me-in-pink-hat.webp?lqip";
 	import { morphName } from "#lib/view-transition.svelte.ts";
 	import { profile } from "#lib/profile.ts";
@@ -68,15 +69,21 @@
 			class="relative hidden h-full min-w-0 flex-1/5 px450:block px500:flex-1/3
 				md:flex-1 px980:flex-2/5 px1100:flex-32"
 		>
-			<enhanced:img
-				class="absolute top-0 left-0 size-full bg-neutral-200 object-cover
-					object-[52%_50%]"
-				src="#lib/assets/me-in-pink-hat.webp"
-				style="background: url({meInPinkHatLqip.lqip}) center / cover
-					no-repeat;"
-				alt="Me in a pink hat"
-				width="904"
-			/>
+			<picture>
+				{#each Object.entries(meInPinkHat.sources) as [format, srcset] (format)}
+					<source {srcset} type="image/{format}" media="(min-width: 450px)" />
+				{/each}
+				<img
+					class="absolute top-0 left-0 size-full bg-neutral-200 object-cover
+						object-[52%_50%]"
+					src={meInPinkHatLqip.lqip}
+					style="background: url({meInPinkHatLqip.lqip}) center / cover
+						no-repeat;"
+					alt="Me in a pink hat"
+					width={meInPinkHat.img.w}
+					height={meInPinkHat.img.h}
+				/>
+			</picture>
 		</div>
 	</div>
 </GreetingsCard>
