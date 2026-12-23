@@ -2,7 +2,7 @@ type Network = {
 	address: string;
 	trustWalletId: number;
 	ledgerLiveName: string;
-	metaMask?: true;
+	metaMaskChainId?: number;
 };
 
 export const iban = "ES3101829003990206087791";
@@ -12,7 +12,7 @@ export const networks = {
 		address: "0xE3e548ae4f1f74195857084ED335EF89C29Ce43c",
 		trustWalletId: 60,
 		ledgerLiveName: "ethereum",
-		metaMask: true,
+		metaMaskChainId: 1,
 	},
 	tron: {
 		address: "THgEkWLWJsLFJ5FfQFCasF1zbwJNLHyrkF",
@@ -60,14 +60,14 @@ export const clickToPayCoin = (
 	networkName: NetworkName,
 	token?: Token,
 ): ClickToPay => {
-	const { address, trustWalletId, ledgerLiveName, metaMask }: Network =
+	const { address, trustWalletId, ledgerLiveName, metaMaskChainId }: Network =
 		networks[networkName];
 	return {
 		trustWallet: `https://link.trustwallet.com/send?asset=c${trustWalletId}${token ? `_t${token.contract}` : ""}&address=${address}`,
-		...(metaMask && {
+		...(metaMaskChainId && {
 			metaMask: token
-				? `https://metamask.app.link/send/${token.contract}/transfer?address=${address}`
-				: `https://metamask.app.link/send/${address}`,
+				? `https://link.metamask.io/send/${token.contract}@${metaMaskChainId}/transfer?address=${address}`
+				: `https://link.metamask.io/send/${address}@${metaMaskChainId}`,
 		}),
 		ledgerLive: `ledgerlive://send?currency=${token?.ledgerLiveName ?? ledgerLiveName}&recipient=${address}`,
 	};
