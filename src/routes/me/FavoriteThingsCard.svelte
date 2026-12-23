@@ -154,7 +154,8 @@
 							{src}
 							{alt}
 							class="size-full shrink-0 rounded-[12.59cqw] bg-neutral-600
-								bg-cover object-cover indent-[8cqw] text-[6.22cqw] text-inherit"
+								bg-cover object-cover indent-[8cqw] text-[6.22cqw] text-inherit
+								forced-colors-edge"
 							style="background-image: url({lqip})"
 							style:clip-path={clipPath}
 							draggable="false"
