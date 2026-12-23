@@ -10,7 +10,7 @@
 	size="md"
 	class="@container col-start-2 col-end-4 row-start-4 row-end-5
 		px580:col-start-1 px580:col-end-4 px580:row-start-7 px580:row-end-8
-		md:col-start-1 md:col-end-4 md:row-start-4 md:row-end-5"
+		lg:col-start-1 lg:col-end-4 lg:row-start-4 lg:row-end-5"
 	aria-label="LGBTQIA+ support card / Background image: LGBTQIA+ Pride-themed McDonalds in Madrid"
 >
 	<!-- svelte-ignore a11y_no_noninteractive_tabindex -->

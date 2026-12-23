@@ -8,8 +8,8 @@
 	rel="noopener noreferrer"
 	target="_blank"
 	class="@container col-start-1 col-end-2 row-start-4 row-end-5 cursor-default
-		rounded-[11.76%] focus-lg md:col-start-1 md:col-end-2 md:row-start-5
-		md:row-end-6 px1180:col-start-9 px1180:col-end-10 px1180:row-start-1
+		rounded-[11.76%] focus-lg lg:col-start-1 lg:col-end-2 lg:row-start-5
+		lg:row-end-6 px1180:col-start-9 px1180:col-end-10 px1180:row-start-1
 		px1180:row-end-2"
 	aria-label="Open to work – my LinkedIn profile"
 >

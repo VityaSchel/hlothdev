@@ -40,8 +40,8 @@
 			? `absolute top-0 left-0 z-1 col-span-full col-start-1 row-span-full
 				row-start-1 size-full`
 			: `relative col-start-1 col-end-3 row-start-9 row-end-11 px580:col-start-4
-				px580:col-end-6 px580:row-start-2 px580:row-end-4 md:col-start-7
-				md:col-end-9 md:row-start-1 md:row-end-3`,
+				px580:col-end-6 px580:row-start-2 px580:row-end-4 lg:col-start-7
+				lg:col-end-9 lg:row-start-1 lg:row-end-3`,
 	]}
 	viewId={inert ? undefined : "privacy-rights"}
 	data-nosnippet={inert ? "" : undefined}
@@ -53,7 +53,7 @@
 		src="#lib/assets/privacy-rights.webp?w=768;1080;1536;1920;2400"
 		sizes={expanded
 			? "max(100vw, 211vh)"
-			: "(min-width: 1280px) 555px, (min-width: 768px) 47vw, (min-width: 580px) 75vw, 125vw"}
+			: "(min-width: 1280px) 555px, (min-width: 1024px) 47vw, (min-width: 580px) 75vw, 125vw"}
 		class="absolute top-0 left-0 size-full bg-neutral-200 bg-cover object-cover
 			object-[30%] forced-colors-edge select-none
 			forced-colors:rounded-[inherit]"

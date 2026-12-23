@@ -8,8 +8,8 @@
 <GridCard
 	size="xs"
 	class="@container col-start-1 col-end-2 row-start-8 row-end-9 bg-[#2E2E2E]
-		text-white px580:row-start-5 px580:row-end-6 md:col-start-6 md:col-end-7
-		md:row-start-1 md:row-end-2"
+		text-white px580:row-start-5 px580:row-end-6 lg:col-start-6 lg:col-end-7
+		lg:row-start-1 lg:row-end-2"
 	aria-label="Languages I speak card"
 >
 	<div class="flex size-full flex-col gap-[3.36cqw] px-[9.24cqw] py-[6.72cqw]">
