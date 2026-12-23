@@ -31,6 +31,7 @@
 <div
 	class="page-background fixed top-0 left-0 w-full select-none"
 	aria-hidden="true"
+	inert
 >
 	<enhanced:img
 		class="absolute top-0 left-0 size-full bg-[#1c330c] object-cover"
@@ -107,5 +108,16 @@
 	video.s.v.a.g.a.svaga.i.have.it.navalom {
 		/* gaslighting Firefox to force it to blur backdrop on top of video */
 		clip-path: polygon(0% 0%, 0% 100%, 100% 100%, 100% 0%);
+	}
+	/* browsers force native controls without JavaScript, and Safari can't hide them */
+	video::-webkit-media-controls {
+		display: none !important;
+	}
+	@supports (font: -apple-system-body) {
+		@media (scripting: none) {
+			video {
+				display: none;
+			}
+		}
 	}
 </style>
