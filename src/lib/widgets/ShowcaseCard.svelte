@@ -28,7 +28,8 @@
 	href="/showcase/{id}"
 	class="flex shrink-0 cursor-default flex-col items-center gap-1.5 select-none
 		focus:outline-0 focus-visible:bg-stone-600/50 focus-visible:outline-8
-		focus-visible:outline-stone-600/50"
+		focus-visible:outline-stone-600/50
+		contrast-more:focus-visible:outline-stone-200"
 	draggable="false"
 >
 	<enhanced:img

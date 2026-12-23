@@ -99,7 +99,8 @@ html {
 
 @utility focus-lg-dark {
 	@variant focus-visible {
-		@apply outline-3 outline-offset-6 outline-stone-700/40;
+		@apply outline-3 outline-offset-6 outline-stone-700/40
+			contrast-more:outline-black;
 	}
 }
 
@@ -117,7 +118,8 @@ html {
 
 @utility focus-sm-dark {
 	@variant focus-visible {
-		@apply outline-3 -outline-offset-4 outline-stone-700/40;
+		@apply outline-3 -outline-offset-4 outline-stone-700/40
+			contrast-more:outline-black;
 	}
 }
 
