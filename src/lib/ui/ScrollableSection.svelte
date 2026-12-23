@@ -81,9 +81,6 @@
 </section>
 
 <style>
-	.checkbox-content :global(.banner) {
-		height: 115px;
-	}
 	.checkbox-content:has(.checkbox:not(:checked)) {
 		.show-less {
 			display: none;
