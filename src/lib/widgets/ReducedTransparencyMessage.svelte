@@ -4,33 +4,24 @@
 	let { visible }: { visible: boolean } = $props();
 </script>
 
-<div
-	class={[
-		"hidden max-w-full",
-		{
-			"transparency-reduce-preferred:block": visible,
-		},
-	]}
+<Alert
+	class="hidden w-137.5 transparency-reduce-preferred:block"
+	id="reduced-transparency"
+	srName="Transparency reduced"
+	{visible}
 >
-	<Alert
-		class="w-137.5"
-		id="reduced-transparency"
-		srName="Transparency reduced"
-		{visible}
+	<b class="font-semibold">Reduce transparency</b>
+	preference was detected in your OS settings.
+	<br />
+	All translucent background materials will be rendered as solid.
+	<br />
+	If you have enabled it accidentally,
+	<a
+		href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-transparency#user_preferences"
+		target="_blank"
+		rel="noopener noreferrer nofollow"
+		class="font-semibold"
 	>
-		<b class="font-semibold">Reduce transparency</b>
-		preference was detected in your OS settings.
-		<br />
-		All translucent background materials will be rendered as solid.
-		<br />
-		If you have enabled it accidentally,
-		<a
-			href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-transparency#user_preferences"
-			target="_blank"
-			rel="noopener noreferrer nofollow"
-			class="font-semibold"
-		>
-			here’s how to disable it.
-		</a>
-	</Alert>
-</div>
+		here’s how to disable it.
+	</a>
+</Alert>

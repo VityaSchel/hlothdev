@@ -26,14 +26,15 @@
 	class={[
 		` animate-in alert-shadow relative max-w-full rounded-[10px] bg-linear-to-br
 		from-[#b5acac] to-[#a3aca0] p-2.5 pr-3 text-right leading-4.75 font-medium
-		text-[#373737] transition-opacity forced-colors:border
-		forced-colors:border-[CanvasText] forced-colors:bg-[Canvas]
-		forced-colors:p-2.25 forced-colors:pr-2.75 forced-colors:text-[CanvasText]
-		transparency-reduce:bg-[#b9b9b9] transparency-reduce:bg-none
-		forced-colors:[&_a]:text-[LinkText] [&_br]:hidden sm:[&_br]:block `,
+		text-[#373737] transition-[opacity,display] transition-discrete
+		forced-colors:border forced-colors:border-[CanvasText]
+		forced-colors:bg-[Canvas] forced-colors:p-2.25 forced-colors:pr-2.75
+		forced-colors:text-[CanvasText] transparency-reduce:bg-[#b9b9b9]
+		transparency-reduce:bg-none forced-colors:[&_a]:text-[LinkText]
+		[&_br]:hidden sm:[&_br]:block `,
 		{
 			"opacity-100": visible,
-			"animate-none! opacity-0": !visible,
+			"hidden! animate-none! opacity-0": !visible,
 		},
 		className,
 	]}
@@ -45,11 +46,8 @@
 		method="POST"
 		use:enhance={() => {
 			visible = false;
-			return ({ update, result }) => {
-				if (result.type !== "success" && result.type !== "redirect") {
-					visible = true;
-				}
-				return update();
+			return ({ result }) => {
+				visible = result.type !== "redirect";
 			};
 		}}
 	>
