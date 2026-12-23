@@ -25,12 +25,11 @@
 	role="status"
 	class={[
 		` animate-in alert-shadow relative max-w-full rounded-[10px] bg-linear-to-br
-		from-[#b5acac] to-[#a3aca0] p-[10px] pr-3 text-right leading-[19px]
-		font-medium text-[#373737] transition-opacity forced-colors:border
+		from-[#b5acac] to-[#a3aca0] p-2.5 pr-3 text-right leading-4.75 font-medium
+		text-[#373737] transition-opacity forced-colors:border
 		forced-colors:border-[CanvasText] forced-colors:bg-[Canvas]
-		forced-colors:p-[9px] forced-colors:pr-[11px]
-		forced-colors:text-[CanvasText] transparency-reduce:bg-[#b9b9b9]
-		transparency-reduce:[background-image:none]
+		forced-colors:p-2.25 forced-colors:pr-2.75 forced-colors:text-[CanvasText]
+		transparency-reduce:bg-[#b9b9b9] transparency-reduce:bg-none
 		forced-colors:[&_a]:text-[LinkText] [&_br]:hidden sm:[&_br]:block `,
 		{
 			"opacity-100": visible,
@@ -42,7 +41,7 @@
 	<h2 class="sr-only">{srName} alert</h2>
 	<form
 		action="/?/dismiss"
-		class="float-left inline-block h-[19px]"
+		class="float-left inline-block h-4.75"
 		method="POST"
 		use:enhance={() => {
 			visible = false;

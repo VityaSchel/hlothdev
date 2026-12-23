@@ -103,7 +103,7 @@
 			</h2>
 			<p
 				class="pb-[3.54cqw] text-[4.33cqw] leading-[5.11cqw] font-medium
-					tracking-[-0.3cqw] break-words @px170:tracking-[-0.25cqw]
+					tracking-[-0.3cqw] wrap-break-word @px170:tracking-[-0.25cqw]
 					@px215:tracking-[-0.2cqw] @px239:tracking-[-0.19cqw]"
 			>
 				I advocate for privacy and prefer self-hosting over SAAS. All my

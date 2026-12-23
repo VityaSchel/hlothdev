@@ -24,8 +24,8 @@
 
 <div class="flex size-full flex-col">
 	<header
-		class="flex h-[52px] w-full shrink-0 items-center justify-between gap-2
-			border-b border-white/25 pr-[15px] contrast-more:rounded-t-[32px]
+		class="flex h-13 w-full shrink-0 items-center justify-between gap-2 border-b
+			border-white/25 pr-3.75 contrast-more:rounded-t-4xl
 			contrast-more:border-white/40 contrast-more:bg-black/25"
 	>
 		<div class="flex h-full flex-row items-center">
@@ -33,9 +33,8 @@
 				href={backUrl}
 				aria-label="Back to previous page"
 				class="flex h-full cursor-default items-center justify-center
-					rounded-tl-[32px] pr-2 pl-[18px] text-white/55
-					[--svg-mask-color:#ffffff8c] focus:outline-0
-					focus-visible:*:rounded-full focus-visible:*:outline-3
+					rounded-tl-4xl pr-2 pl-4.5 text-white/55 [--svg-mask-color:#ffffff8c]
+					focus:outline-0 focus-visible:*:rounded-full focus-visible:*:outline-3
 					focus-visible:*:outline-offset-3 focus-visible:*:outline-stone-200/60
 					active:text-[#EAEAEA] active:[--svg-mask-color:#eaeaea]"
 				draggable="false"
@@ -59,8 +58,8 @@
 				href={button.href}
 				rel={button.external ? "noreferrer noopener" : undefined}
 				target={button.external ? "_blank" : undefined}
-				class="flex h-[22px] min-w-0 cursor-default items-center justify-center
-					rounded-md border border-[#b6a68e]/40 px-[7px] text-[13px]
+				class="flex h-5.5 min-w-0 cursor-default items-center justify-center
+					rounded-md border border-[#b6a68e]/40 px-1.75 text-[13px]
 					text-[#ede1cf]/90 focus-sm select-none hover:border-transparent
 					hover:bg-[#b6a68e]/50 active:border-transparent active:bg-[#b6a68e]/80
 					active:text-[#f7efe2] contrast-more:bg-black/30
@@ -81,7 +80,7 @@
 	<KeyboardNavigationSkipLink class="top-15 left-2" id="footer-nav">
 		Skip to footer navigation
 	</KeyboardNavigationSkipLink>
-	<div class={["max-h-[calc(100%-52px)] flex-1 p-4 px470:p-[25px]", className]}>
+	<div class={["max-h-[calc(100%-52px)] flex-1 p-4 px470:p-6.25", className]}>
 		{@render children?.()}
 	</div>
 </div>

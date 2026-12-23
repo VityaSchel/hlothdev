@@ -76,7 +76,7 @@
 	<Nav />
 	<div
 		class={[
-			` pointer-events-none fixed right-0 bottom-0 z-[2000] max-w-full flex-col
+			` pointer-events-none fixed right-0 bottom-0 z-2000 max-w-full flex-col
 			items-end gap-4 px-4 pt-5 pb-15 *:pointer-events-auto md:pr-10 `,
 			browser || !jsDisabledAlertVisible ? "hidden" : "flex",
 			{

@@ -21,8 +21,8 @@
 		<div
 			class="relative flex min-w-0 flex-4/5 flex-col items-start gap-6
 				overflow-auto rounded-l-[55px] focus-scrollable px500:flex-2/3
-				px600:flex-row px600:p-[34px] md:flex-1 px980:flex-3/5 px980:gap-[34px]
-				px1100:flex-[62]"
+				px600:flex-row px600:p-8.5 md:flex-1 px980:flex-3/5 px980:gap-8.5
+				px1100:flex-62"
 		>
 			<nav
 				class="absolute top-6 left-6 z-1 shrink-0 px600:sticky px600:top-0
@@ -40,12 +40,12 @@
 			>
 				<div
 					class="flex flex-1 flex-col text-base leading-relaxed font-medium
-						px600:text-lg px980:text-xl px980:leading-[35px]"
+						px600:text-lg px980:text-xl px980:leading-8.75"
 				>
 					<h1
 						id="heading-{uid}"
 						class="indent-hanging mb-4 text-3xl font-bold px980:mb-7
-							px980:text-[39px] px980:leading-[37px]"
+							px980:text-[39px] px980:leading-9.25"
 					>
 						{profile.about.title}
 						<br />
@@ -65,7 +65,7 @@
 		</div>
 		<div
 			class="relative hidden h-full min-w-0 flex-1/5 px450:block px500:flex-1/3
-				md:flex-1 px980:flex-2/5 px1100:flex-[32]"
+				md:flex-1 px980:flex-2/5 px1100:flex-32"
 		>
 			<enhanced:img
 				class="absolute top-0 left-0 size-full bg-neutral-200 object-cover

@@ -18,17 +18,17 @@
 			overflow-auto rounded-4xl pt-4 focus-scrollable md:overflow-visible"
 	>
 		<div
-			class="flex aspect-[376/441] w-full flex-col gap-3 px-4 max-md:h-auto
-				max-md:shrink-0 px420:aspect-[434/375] px470:aspect-[694/407]
-				px470:gap-4 md:aspect-[1384/236] md:flex-row"
+			class="flex aspect-376/441 w-full flex-col gap-3 px-4 max-md:h-auto
+				max-md:shrink-0 px420:aspect-434/375 px470:aspect-694/407 px470:gap-4
+				md:aspect-1384/236 md:flex-row"
 		>
 			<MeCard />
-			<div class="flex flex-col gap-3 px470:flex-1 px470:gap-4 md:flex-[593]">
+			<div class="flex flex-col gap-3 px470:flex-1 px470:gap-4 md:flex-593">
 				<ResumeCard />
 				<div
-					class="flex flex-col gap-2.5 max-px470:aspect-[402/56]
-						max-px470:h-auto max-px470:w-full px420:min-h-0 px420:flex-row
-						px470:flex-1 px470:gap-4 xl:min-h-auto"
+					class="flex flex-col gap-2.5 max-px470:aspect-402/56 max-px470:h-auto
+						max-px470:w-full px420:min-h-0 px420:flex-row px470:flex-1
+						px470:gap-4 xl:min-h-auto"
 				>
 					<DonateCard />
 					<OnionMirrorCard />

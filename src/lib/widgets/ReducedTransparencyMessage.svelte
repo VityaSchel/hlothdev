@@ -13,7 +13,7 @@
 	]}
 >
 	<Alert
-		class="w-[550px]"
+		class="w-137.5"
 		id="reduced-transparency"
 		srName="Transparency reduced"
 		{visible}

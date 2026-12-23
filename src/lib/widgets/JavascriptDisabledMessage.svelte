@@ -14,7 +14,7 @@
 >
 	<noscript>
 		<Alert
-			class="w-[575px]"
+			class="w-143.75"
 			id="javascript-disabled"
 			srName="JavaScript disabled"
 			{visible}

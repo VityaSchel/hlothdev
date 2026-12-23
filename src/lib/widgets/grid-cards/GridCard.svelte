@@ -76,7 +76,7 @@
 	class={[
 		preset.class,
 		`forced-colors-edge
-		forced-colors:[&[style*='--squircle-radius']]:rounded-(--squircle-radius)!`,
+		forced-colors:[[style*='--squircle-radius']]:rounded-(--squircle-radius)!`,
 		className,
 		{ bg },
 	]}

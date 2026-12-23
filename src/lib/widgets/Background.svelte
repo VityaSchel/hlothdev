@@ -49,8 +49,8 @@
 			playsinline
 			disablepictureinpicture
 			disableremoteplayback
-			class="s v a g a svaga i have it navalom absolute top-0 left-0 z-[1]
-				h-full w-full object-cover object-center motion-reduce:hidden"
+			class="s v a g a svaga i have it navalom absolute top-0 left-0 z-1 h-full
+				w-full object-cover object-center motion-reduce:hidden"
 			loop
 		>
 			<source src={hevcVideo} type="video/mp4; codecs=hvc1" />
@@ -62,7 +62,7 @@
 
 <div
 	class="page-container no-py-when-short relative flex w-full flex-col
-		items-center justify-center gap-[2px] overflow-clip p-3 pb-2 font-sf-pro
+		items-center justify-center gap-0.5 overflow-clip p-3 pb-2 font-sf-pro
 		md:p-8 md:pb-5"
 >
 	{@render children()}

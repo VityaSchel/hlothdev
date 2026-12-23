@@ -20,15 +20,15 @@
 </script>
 
 <section
-	class="checkbox-content flex flex-col gap-4 px470:gap-[8px]"
+	class="checkbox-content flex flex-col gap-4 px470:gap-2"
 	{id}
 	aria-label="Section {name} of showcase"
 >
 	<div class="flex items-end justify-between px-4 px470:px-8">
 		<h2
 			id="section-heading-{uid}"
-			class="font-display text-base leading-[19px] font-semibold
-				tracking-[-0.2px] select-none"
+			class="font-display text-base leading-4.75 font-semibold tracking-[-0.2px]
+				select-none"
 		>
 			{name}
 		</h2>
@@ -63,7 +63,7 @@
 	</div>
 	<div
 		class={[
-			` nowrap-flex wrap-styles scrollbar-thin gap-[10px] overflow-scroll px-4
+			` nowrap-flex wrap-styles scrollbar-thin gap-2.5 overflow-scroll px-4
 			pt-[0.5px] pb-3 focus-scrollable px470:px-8 `,
 			{
 				"nowrap-fade-out-mask": scrollX === 0,

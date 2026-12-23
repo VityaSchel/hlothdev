@@ -26,13 +26,13 @@
 
 <a
 	href="/showcase/{id}"
-	class="flex shrink-0 cursor-default flex-col items-center gap-[6px]
-		select-none focus:outline-0 focus-visible:bg-stone-600/50
-		focus-visible:outline-[8px] focus-visible:outline-stone-600/50"
+	class="flex shrink-0 cursor-default flex-col items-center gap-1.5 select-none
+		focus:outline-0 focus-visible:bg-stone-600/50 focus-visible:outline-8
+		focus-visible:outline-stone-600/50"
 	draggable="false"
 >
 	<enhanced:img
-		class="banner showcase-view-transition aspect-2/1 h-[115px] w-[230px]
+		class="banner showcase-view-transition aspect-2/1 h-28.75 w-57.5
 			rounded-[5px] bg-neutral-600 bg-cover object-cover"
 		style="background-image: url({banner.lqip.lqip})"
 		style:--morph-name="showcase-{id}"

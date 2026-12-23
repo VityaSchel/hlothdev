@@ -15,7 +15,7 @@
 {#key project.id}
 	<PageWrapper viewId="showcase-{project.id}" class="showcase-view-transition">
 		<SubpageWrapper
-			class="overflow-auto rounded-b-[32px] focus-scrollable"
+			class="overflow-auto rounded-b-4xl focus-scrollable"
 			title="{project.id}.svelte"
 			srTitle="Showcase project page: {name}"
 			backUrl="/"

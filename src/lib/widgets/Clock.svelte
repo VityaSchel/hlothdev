@@ -75,7 +75,7 @@
 		<div class="dot size-[3.36%] bg-[#ff9500]"></div>
 		<div class="dot top size-[1.68%] bg-white"></div>
 		<span
-			class="text-outline absolute top-2/3 left-1/2 z-[10] -translate-x-1/2
+			class="text-outline absolute top-2/3 left-1/2 z-10 -translate-x-1/2
 				-translate-y-1/2 cursor-auto text-[8.8cqw] font-semibold text-white
 				mix-blend-difference select-auto"
 		>

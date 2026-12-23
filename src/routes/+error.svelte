@@ -8,7 +8,7 @@
 <PageMetadata
 	name={page.status === 404 ? "Page Not Found" : `Error ${page.status}`}
 />
-<PageWrapper class="h-full md:max-h-[645px]">
+<PageWrapper class="h-full md:max-h-161.25">
 	<SubpageWrapper
 		class="@container-size flex overflow-auto"
 		title="+error.svelte"
@@ -17,9 +17,9 @@
 	>
 		<div class="m-auto max-w-full">
 			<div
-				class="shadow-container mb-[20cqb] flex w-[260px] max-w-full flex-col
-					items-center justify-center gap-4 rounded-[10px] bg-[#282828]/50 p-4
-					pt-5 text-center forced-colors-edge"
+				class="shadow-container mb-[20cqb] flex w-65 max-w-full flex-col
+					items-center justify-center gap-4 rounded-[10px] bg-opaque-sheet/50
+					p-4 pt-5 text-center forced-colors-edge"
 			>
 				<enhanced:img
 					src="#lib/assets/error.webp?enhanced"
@@ -28,18 +28,18 @@
 					height="128"
 					style="width: 64px; height: 64px"
 				/>
-				<div class="flex flex-col gap-[10px] text-white/85">
+				<div class="flex flex-col gap-2.5 text-white/85">
 					<h1 class="text-[13px] leading-4 font-bold">Error {page.status}</h1>
-					<p class="text-[11px] leading-[14px] font-normal">
+					<p class="text-[11px] leading-3.5 font-normal">
 						{page.error?.message || "An unexpected error occurred"}
 					</p>
 				</div>
 				<a
 					href="/"
-					class="bg inset-shadow-top min-h-[28px] w-full rounded-[5px] px-2
-						py-[6px] text-[13px] leading-4 select-none forced-colors:border
-						forced-colors:bg-[Canvas] forced-colors:px-[7px]
-						forced-colors:py-[5px]"
+					class="bg inset-shadow-top min-h-7 w-full rounded-[5px] px-2 py-1.5
+						text-[13px] leading-4 select-none forced-colors:border
+						forced-colors:bg-[Canvas] forced-colors:px-1.75
+						forced-colors:py-1.25"
 					draggable="false"
 				>
 					Return to Home Page

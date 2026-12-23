@@ -14,7 +14,7 @@
 		`flex w-0 cursor-default overflow-clip transition-[width] duration-300
 		group-hover:w-5 focus-visible:w-5`,
 		{
-			"brightness-[48%]": pressed,
+			"brightness-48": pressed,
 		},
 	]}
 	onpointerdown={() => (pressed = true)}

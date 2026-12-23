@@ -53,7 +53,7 @@
 			<div class="flex h-17 select-none">
 				{#each coins as { Icon, rendered } (Icon)}
 					<div
-						class="h-full w-[52px] overflow-visible select-none
+						class="h-full w-13 overflow-visible select-none
 							[&_svg]:forced-colors-edge forced-colors:[&_svg]:rounded-full"
 					>
 						<SvgFallback {...rendered}>

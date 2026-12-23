@@ -57,8 +57,8 @@
 	rel="nofollow noopener noreferrer"
 	target="_blank"
 	class={[
-		` nav-item group flex shrink-0 cursor-default flex-col items-center
-		gap-[3px] self-stretch pt-[5px] pb-[3px] focus-sm select-none `,
+		` nav-item group flex shrink-0 cursor-default flex-col items-center gap-0.75
+		self-stretch pt-1.25 pb-0.75 focus-sm select-none `,
 		className,
 	]}
 	onpointerenter={() => {
@@ -106,10 +106,12 @@
 		{alt}
 		width="50"
 		height="50"
-		class={{ "brightness-[48%]": pressed }}
+		class={{ "brightness-48": pressed }}
 	/>
 	{#if highlight && showHighlight}
-		<span class="size-1 rounded-full bg-[#7C7C7C] forced-colors:bg-[CanvasText]"
+		<span
+			class="size-1 rounded-full bg-thin-typography
+				forced-colors:bg-[CanvasText]"
 		></span>
 	{/if}
 </a>

@@ -23,17 +23,16 @@
 			external: true,
 			text: "Open Developer Resume",
 		}}
-		class="overflow-auto rounded-b-[32px] focus-scrollable px470:py-[26.5px]"
+		class="overflow-auto rounded-b-4xl focus-scrollable px470:py-[26.5px]"
 	>
 		<div
 			class={[
 				"@container-size relative m-auto",
 				isSubpage
-					? "h-full w-full md:min-h-[495px] px1180:min-h-[540px]"
-					: `aspect-[389/1799] h-auto w-full max-w-[470px]
-						px580:aspect-[659/1096] px580:max-w-none md:aspect-[1064/682]
-						md:h-full md:w-auto px957:h-auto px957:w-full
-						px1180:aspect-[1334/540] px1180:h-[540px] px1180:max-h-full
+					? "h-full w-full md:min-h-123.75 px1180:min-h-135"
+					: `aspect-389/1799 h-auto w-full max-w-117.5 px580:aspect-659/1096
+						px580:max-w-none md:aspect-1064/682 md:h-full md:w-auto px957:h-auto
+						px957:w-full px1180:aspect-1334/540 px1180:h-135 px1180:max-h-full
 						px1180:w-auto`,
 			]}
 			aria-label={isSubpage ? "Subpage" : "Grid of cards"}

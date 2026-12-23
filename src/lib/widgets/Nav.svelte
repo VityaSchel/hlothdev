@@ -28,7 +28,7 @@
 </script>
 
 <nav
-	class="nav-fake-view-transition relative h-[65px] shrink-0 rounded-[16px]
+	class="nav-fake-view-transition relative h-16.25 shrink-0 rounded-2xl
 		backdrop-blur-[48px] select-none transparency-reduce:backdrop-blur-none"
 	onpointerleave={() => (selectedNavItem = null)}
 	id="footer-nav"
@@ -43,7 +43,7 @@
 		class="bg-thick transparency-reduce:bg-opaque-row"
 		cornerRadius={16}
 	>
-		<div class="flex items-center gap-[2px] px-[5px]">
+		<div class="flex items-center gap-0.5 px-1.25">
 			<NavItem
 				{...dock("upwork")}
 				icon={upworkIcon}

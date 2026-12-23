@@ -15,7 +15,7 @@
 
 <main
 	class={[
-		`relative min-h-0 w-[1384px] max-w-full rounded-[32px] backdrop-blur-[48px]
+		`relative min-h-0 w-346 max-w-full rounded-4xl backdrop-blur-[48px]
 		transparency-reduce:backdrop-blur-none`,
 		className,
 	]}

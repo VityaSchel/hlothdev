@@ -14,8 +14,8 @@
 	<a
 		{href}
 		class="bg-shadow-card-btn relative max-w-full flex-1 cursor-default
-			rounded-[16px] focus-lg max-px420:aspect-[344/56] px680:flex-2/5 md:flex-1
-			lg:flex-[171]"
+			rounded-2xl focus-lg max-px420:aspect-344/56 px680:flex-2/5 md:flex-1
+			lg:flex-171"
 		aria-label={ariaLabel}
 	>
 		<Squircle class="bg-black/10" cornerRadius={16}>

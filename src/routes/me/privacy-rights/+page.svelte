@@ -51,8 +51,8 @@
 			<div class="mask-t-from-95% pt-3 focus-scrollable px680:overflow-auto">
 				<div
 					class="content flex max-w-full flex-col font-compact-display
-						leading-[19px] font-medium lg:w-[400px] px1150:w-[500px]
-						px1300:w-[550px] px1380:w-[610px]"
+						leading-4.75 font-medium lg:w-100 px1150:w-125 px1300:w-137.5
+						px1380:w-152.5"
 				>
 					<h1
 						class="mb-2 font-extra-condensed text-4xl font-extrabold uppercase
@@ -61,7 +61,7 @@
 						Privacy Is A Human Right
 					</h1>
 					<h2
-						class="mb-4 w-[280px] max-w-full font-condensed text-xl leading-6
+						class="mb-4 w-70 max-w-full font-condensed text-xl leading-6
 							font-bold px1380:w-max px1380:text-2xl"
 					>
 						I’m committed to make privacy not just a feature, but a foundation.
@@ -78,7 +78,7 @@
 						decentralized network. All my open source projects reflect the same
 						philosophy.
 					</p>
-					<p class="break-words">
+					<p class="wrap-break-word">
 						Trusting your data to cloud means trusting whoever hosts it. I
 						prefer self-hosting on infrastructure that I can control. Same
 						mindset shapes my approach to web: I make websites that respect
@@ -99,9 +99,9 @@
 			</div>
 		</div>
 		<div
-			class="flex w-auto max-w-full min-w-0 flex-1 flex-col gap-[15px]
-				focus-scrollable px680:overflow-auto px680:pl-4 lg:w-[540px]
-				lg:min-w-auto lg:flex-auto"
+			class="flex w-auto max-w-full min-w-0 flex-1 flex-col gap-3.75
+				focus-scrollable px680:overflow-auto px680:pl-4 lg:w-135 lg:min-w-auto
+				lg:flex-auto"
 			role="complementary"
 		>
 			{#snippet heading(text: string)}

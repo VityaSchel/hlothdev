@@ -29,7 +29,7 @@
 <a
 	href="/me"
 	class="bg-shadow-card-btn @container-size relative max-w-full flex-1
-		cursor-default rounded-[16px] focus-lg md:flex-[743]"
+		cursor-default rounded-2xl focus-lg md:flex-743"
 	style:--morph-name="me"
 	style:view-transition-name={morphName("me")}
 	aria-label="{profile.name} – about me"
@@ -42,8 +42,8 @@
 	>
 		<div
 			class="@container flex h-full flex-col items-center justify-center
-				gap-[6cqb] rounded-[16px] px-[4%] py-[2%] select-none
-				max-px470:text-center px470:flex-row px470:gap-[12cqb]"
+				gap-[6cqb] rounded-2xl px-[4%] py-[2%] select-none max-px470:text-center
+				px470:flex-row px470:gap-[12cqb]"
 		>
 			<enhanced:img
 				class="aspect-square h-auto w-[35cqi] rounded-full bg-neutral-600
