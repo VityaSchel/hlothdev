@@ -24,21 +24,11 @@ export const profile = {
 		],
 	},
 	links: {
-		upwork: {
-			label: "Upwork",
-			title: "My Upwork",
-			href: "https://www.upwork.com/freelancers/~01a1f59e7a4697be89",
-		},
-		forgejo: {
-			label: "Forgejo",
-			title: "My Git server (Forgejo)",
+		forkejo: {
+			label: "Forkejo",
+			title: "My git server (Forkejo)",
 			href: { subdomain: "git", path: "/hloth" },
 			highlight: true,
-		},
-		linkedin: {
-			label: "LinkedIn",
-			title: "My LinkedIn",
-			href: "https://www.linkedin.com/in/hloth",
 		},
 		matrix: {
 			label: "Matrix",
@@ -51,11 +41,6 @@ export const profile = {
 			title: "Contact me via Telegram",
 			href: "https://t.me/hlothdev",
 		},
-		discord: {
-			label: "Discord",
-			title: "Contact me via Discord",
-			href: "https://discord.com/users/329249421332316166",
-		},
 		email: {
 			label: "Email",
 			title: "Contact me via email",
@@ -63,13 +48,8 @@ export const profile = {
 		},
 		blog: {
 			label: "Blog",
-			title: "Blog",
+			title: "My blog",
 			href: { subdomain: "blog", path: "/" },
-		},
-		instagram: {
-			label: "Instagram",
-			title: "Instagram",
-			href: "https://instagram.com/hlothdev",
 		},
 	} satisfies Record<string, ProfileLink>,
 } as const;

@@ -5,15 +5,11 @@
 	import Tooltip from "#lib/ui/Tooltip.svelte";
 	import { subdomainUrl } from "#lib/utils.ts";
 	import { profile, resolveHref, type ProfileLink } from "#lib/profile.ts";
-	import upworkIcon from "#lib/assets/dock-icons/upwork.webp?no-inline";
 	import forgejoIcon from "#lib/assets/dock-icons/forgejo.webp?no-inline";
-	import linkedinIcon from "#lib/assets/dock-icons/linkedin.webp?no-inline";
 	import elementIcon from "#lib/assets/dock-icons/element.webp?no-inline";
 	import telegramIcon from "#lib/assets/dock-icons/telegram.webp?no-inline";
-	import discordIcon from "#lib/assets/dock-icons/discord.webp?no-inline";
 	import mailIcon from "#lib/assets/dock-icons/mail.webp?no-inline";
 	import blogIcon from "#lib/assets/dock-icons/blog.webp?no-inline";
-	import instagramIcon from "#lib/assets/dock-icons/instagram.webp?no-inline";
 
 	let selectedNavItem: SelectedNavItem | null = $state(null);
 
@@ -45,26 +41,12 @@
 	>
 		<div class="flex items-center gap-0.5 px-1.25">
 			<NavItem
-				{...dock("upwork")}
-				icon={upworkIcon}
-				alt="Upwork icon"
-				class="hidden px500:block"
-				bind:selectedNavItem
-			/>
-			<NavItem
-				{...dock("forgejo")}
+				{...dock("forkejo")}
 				icon={forgejoIcon}
 				alt="Forgejo icon"
 				bind:selectedNavItem
 			/>
-			<NavItem
-				{...dock("linkedin")}
-				icon={linkedinIcon}
-				alt="Linkedin icon"
-				class="hidden px400:block"
-				bind:selectedNavItem
-			/>
-			<NavSeparator class="hidden px600:block" />
+			<NavSeparator class="hidden px400:block" />
 			<NavItem
 				{...dock("matrix")}
 				icon={elementIcon}
@@ -75,34 +57,20 @@
 				{...dock("telegram")}
 				icon={telegramIcon}
 				alt="Telegram icon"
-				class="hidden px350:block"
+				class="hidden px300:block"
 				bind:selectedNavItem
 			/>
-			<NavItem
-				{...dock("discord")}
-				icon={discordIcon}
-				alt="Discord icon"
-				class="hidden px500:block"
-				bind:selectedNavItem
-			/>
-			<NavSeparator class="hidden px600:block" />
 			<NavItem
 				{...dock("email")}
 				icon={mailIcon}
 				alt="Email icon"
 				bind:selectedNavItem
 			/>
+			<NavSeparator class="hidden px400:block" />
 			<NavItem
 				{...dock("blog")}
 				icon={blogIcon}
 				alt="My blog icon"
-				class="hidden px300:block"
-				bind:selectedNavItem
-			/>
-			<NavItem
-				{...dock("instagram")}
-				icon={instagramIcon}
-				alt="Instagram icon"
 				bind:selectedNavItem
 			/>
 		</div>
