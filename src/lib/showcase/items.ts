@@ -20,7 +20,11 @@ export type ShowcaseItem = {
 	description: Snippet;
 	/** Description for meta-tags under 160 characters */
 	shortDescription: string;
-	images: (ShowcaseImage & { alt: string; class?: string })[];
+	images: (ShowcaseImage & {
+		alt: string;
+		class?: string;
+		transparent?: boolean;
+	})[];
 	links?: () => { url: string; label: string }[];
 };
 
