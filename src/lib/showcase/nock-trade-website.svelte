@@ -36,12 +36,6 @@
 				alt: "Nock.trade account page in dark theme with text: Viktor / [button with a pencil]; nocktrade@hloth.dev; Change password / Delete account",
 			},
 		],
-		links: () => [
-			{
-				url: "https://nock.trade",
-				label: "Visit Nock Trade",
-			},
-		],
 	};
 </script>
 
@@ -49,7 +43,8 @@
 	<p>
 		Nock Exchange is a cryptotrading OTC marketplace for NOCK cryptocoin. It
 		allows user to effortlessly sell their NOCK or place a buy order with a
-		single click. The project was built for my freelance client in mid-2025.
+		single click. The project was built for my freelance client in mid-2025. The
+		exchange has since shut down.
 	</p>
 	<h2>Design</h2>
 	<p>

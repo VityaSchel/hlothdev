@@ -18,7 +18,7 @@
 		],
 		links: () => [
 			{
-				url: subdomainUrl("blog", "/blog/moreofme"),
+				url: subdomainUrl("blog", "/moreofme"),
 				label: "Read my blog post about Moreof.me",
 			},
 		],
