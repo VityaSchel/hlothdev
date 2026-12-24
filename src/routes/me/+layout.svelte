@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { afterNavigate } from "$app/navigation";
 	import { page } from "$app/state";
 	import { subdomainUrl } from "#lib/utils.ts";
 	import PageWrapper from "#lib/widgets/PageWrapper.svelte";
@@ -11,6 +12,12 @@
 	} = $props();
 
 	let isSubpage = $derived(page.route.id !== "/me");
+	let content: HTMLElement;
+
+	afterNavigate(({ type }) => {
+		if (type === "link" && isSubpage)
+			content.parentElement?.scrollTo({ top: 0, behavior: "instant" });
+	});
 </script>
 
 <PageWrapper viewId="me" class={{ "max-lg:h-full": isSubpage }}>
@@ -26,6 +33,7 @@
 		class="overflow-auto rounded-b-4xl focus-scrollable px470:py-[26.5px]"
 	>
 		<div
+			bind:this={content}
 			class={[
 				"@container-size relative m-auto",
 				isSubpage
