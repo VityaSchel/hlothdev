@@ -82,7 +82,11 @@
 				{/each}
 			</div>
 		</div>
-		<div class="shrink-0 overflow-clip" aria-label="Crypto wallet details">
+		<div
+			class="shrink-0 overflow-clip"
+			role="group"
+			aria-label="Crypto wallet details"
+		>
 			{#if preferred}
 				<span
 					class="text-[23px] leading-7 font-medium tracking-[-0.5px]
@@ -115,6 +119,7 @@
 					style:--address-height={addressHeight ? `${addressHeight}px` : "auto"}
 					ontransitionstart={() => (collapseAddress = false)}
 					ontransitionend={() => (collapseAddress = true)}
+					role="group"
 					aria-label="Donation crypto wallet address"
 				>
 					<span

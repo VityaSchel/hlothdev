@@ -134,6 +134,7 @@
 		px1180:col-end-11 px1180:row-start-2 px1180:row-end-3"
 	bind:clientWidth={width}
 	bind:clientHeight={height}
+	role="group"
 	aria-label="My favorite things card"
 >
 	<div
