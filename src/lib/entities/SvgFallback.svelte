@@ -65,4 +65,10 @@
 		mask: var(--svg-mask) no-repeat center / contain;
 		background-color: var(--svg-mask-color);
 	}
+	@media (forced-colors: active) {
+		.mono {
+			forced-color-adjust: none;
+			background-color: CanvasText;
+		}
+	}
 </style>
