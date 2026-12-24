@@ -32,8 +32,9 @@
 			</nav>
 			<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
 			<div
-				class="mt-16 overflow-auto mask-t-from-95% p-7 pt-4 focus-scrollable
-					px600:mt-0 px600:overflow-visible px600:mask-none px600:p-0"
+				class="mt-16 overflow-auto mask-t-from-[max(95%,100%-1rem)] p-7 pt-4
+					focus-scrollable contrast-more:mask-none px600:mt-0
+					px600:overflow-visible px600:mask-none px600:p-0"
 				tabindex={wide.current ? undefined : 0}
 				role="region"
 				aria-labelledby="heading-{uid}"
