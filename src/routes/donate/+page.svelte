@@ -15,7 +15,7 @@
 	import LitecoinIcon from "#lib/icons/LitecoinIcon.svelte";
 	import LitecoinIconRendered from "#lib/icons/LitecoinIcon.svelte?render";
 	import DonateCurrencyCard from "./DonateCurrencyCard.svelte";
-	import { clickToPayCoin, clickToPayToken, iban, networks } from "./consts";
+	import { donations } from "./consts";
 
 	const coins = {
 		tether: { Icon: TetherIcon, rendered: TetherIconRendered },
@@ -25,46 +25,6 @@
 		bitcoin: { Icon: BitcoinIcon, rendered: BitcoinIconRendered },
 		litecoin: { Icon: LitecoinIcon, rendered: LitecoinIconRendered },
 	};
-
-	const cards: import("svelte").ComponentProps<typeof DonateCurrencyCard>[] = [
-		{
-			name: "USDT TRC-20",
-			preferred: true,
-			address: networks.tron.address,
-			clickToPay: clickToPayToken("usdtTrc20"),
-			coins: [coins.tether, coins.tron],
-		},
-		{
-			name: "USDT ERC-20",
-			address: networks.eth.address,
-			clickToPay: clickToPayToken("usdtErc20"),
-			coins: [coins.tether, coins.ethereum],
-		},
-		{
-			name: "IBAN",
-			address: iban,
-			subtitle: "Swift/BIC code: BBVAESMM",
-			coins: [coins.iban],
-		},
-		{
-			name: "Bitcoin",
-			address: networks.btc.address,
-			clickToPay: clickToPayCoin("btc"),
-			coins: [coins.bitcoin],
-		},
-		{
-			name: "Ethereum",
-			address: networks.eth.address,
-			clickToPay: clickToPayCoin("eth"),
-			coins: [coins.ethereum],
-		},
-		{
-			name: "Litecoin",
-			address: networks.ltc.address,
-			clickToPay: clickToPayCoin("ltc"),
-			coins: [coins.litecoin],
-		},
-	];
 </script>
 
 <PageMetadata
@@ -87,8 +47,11 @@
 				px630:grid-cols-2 px870:h-full px870:min-h-133.75 px870:grid-cols-3
 				no-hover:h-auto!"
 		>
-			{#each cards as card (card.name)}
-				<DonateCurrencyCard {...card} />
+			{#each donations as donation (donation.name)}
+				<DonateCurrencyCard
+					{...donation}
+					coins={donation.coins.map((coin) => coins[coin])}
+				/>
 			{/each}
 		</div>
 	</SubpageWrapper>

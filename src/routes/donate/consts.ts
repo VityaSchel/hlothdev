@@ -5,9 +5,10 @@ type Network = {
 	metaMaskChainId?: number;
 };
 
-export const iban = "ES3101829003990206087791";
+const iban = "ES3101829003990206087791";
+const bic = "BBVAESMM";
 
-export const networks = {
+const networks = {
 	eth: {
 		address: "0xE3e548ae4f1f74195857084ED335EF89C29Ce43c",
 		trustWalletId: 60,
@@ -56,7 +57,7 @@ export type ClickToPay = Partial<
 	Record<"trustWallet" | "metaMask" | "ledgerLive", string>
 >;
 
-export const clickToPayCoin = (
+const clickToPayCoin = (
 	networkName: NetworkName,
 	token?: Token,
 ): ClickToPay => {
@@ -73,5 +74,54 @@ export const clickToPayCoin = (
 	};
 };
 
-export const clickToPayToken = (token: keyof typeof tokens) =>
+const clickToPayToken = (token: keyof typeof tokens) =>
 	clickToPayCoin(tokens[token].network, tokens[token]);
+
+type Donation = {
+	name: string;
+	preferred?: boolean;
+	address: string;
+	subtitle?: string;
+	clickToPay?: ClickToPay;
+	coins: ("tether" | "tron" | "ethereum" | "iban" | "bitcoin" | "litecoin")[];
+};
+
+export const donations: Donation[] = [
+	{
+		name: "USDT TRC-20",
+		preferred: true,
+		address: networks.tron.address,
+		clickToPay: clickToPayToken("usdtTrc20"),
+		coins: ["tether", "tron"],
+	},
+	{
+		name: "USDT ERC-20",
+		address: networks.eth.address,
+		clickToPay: clickToPayToken("usdtErc20"),
+		coins: ["tether", "ethereum"],
+	},
+	{
+		name: "IBAN",
+		address: iban,
+		subtitle: `Swift/BIC code: ${bic}`,
+		coins: ["iban"],
+	},
+	{
+		name: "Bitcoin",
+		address: networks.btc.address,
+		clickToPay: clickToPayCoin("btc"),
+		coins: ["bitcoin"],
+	},
+	{
+		name: "Ethereum",
+		address: networks.eth.address,
+		clickToPay: clickToPayCoin("eth"),
+		coins: ["ethereum"],
+	},
+	{
+		name: "Litecoin",
+		address: networks.ltc.address,
+		clickToPay: clickToPayCoin("ltc"),
+		coins: ["litecoin"],
+	},
+];
