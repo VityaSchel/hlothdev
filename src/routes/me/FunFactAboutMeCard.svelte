@@ -34,8 +34,8 @@
 			class="leading-[9.24cqw] tracking-[-0.08em] text-white/50
 				@px95:tracking-[-0.065em]"
 		>
-			I was coding in Pascal in 2011, then learned Python, then PHP and finally
-			web in 2020
+			I was coding in Pascal in 2011, then Python, then PHP and finally
+			JavaScript in 2020
 		</p>
 	</div>
 </GridCard>
